@@ -532,14 +532,14 @@ export const projects = [
     lat: 47.4991, lng: 19.0638,
     district: L("VIIᵉ arrondissement · Erzsébetváros", "7th district · Erzsébetváros", "7. Bezirk · Erzsébetváros", "VII. kerület · Erzsébetváros"),
     type: L("Investissement locatif", "Rental investment", "Mietinvestment", "Bérleti befektetés"),
-    price: 290000, priceFromHuf: true, priceHuf: L("105,85 M Ft", "105.85 M Ft", "105,85 Mio. Ft", "105,85 M Ft"), priceM2: "≈ 4 830 €", // Price (Romain, 17 Dec 2026, "prix Klauzal 290k"): €290,000 = 105.85 M Ft at 365 (was €250,000 = 91.25 M Ft)
-    rent: 1370, rentDetail: L("Studio A 720 € · Studio B 650 €", "Studio A €720 · Studio B €650", "Studio A 720 € · Studio B 650 €", "A stúdió 720 € · B stúdió 650 €"),
-    yield: 5.7, // 1 370 × 12 ÷ 290 000 = 5.67 %
+    price: 290000, priceFromHuf: true, priceHuf: L("105,85 M Ft", "105.85 M Ft", "105,85 Mio. Ft", "105,85 M Ft"), priceM2: "≈ 4 140 €", // Price (Romain, 17 Dec 2026, "prix Klauzal 290k"): €290,000 = 105.85 M Ft at 365 (was €250,000 = 91.25 M Ft)
+    rent: 1440, rentDetail: L("Studio A 740 € · Studio B 700 € (charges comprises)", "Studio A €740 · Studio B €700 (charges included)", "Studio A 740 € · Studio B 700 € (inkl. Nebenkosten)", "A stúdió 740 € · B stúdió 700 € (rezsivel együtt)"),
+    yield: 6.0, // 1 440 × 12 ÷ 290 000 = 5.96 % (leases, gross incl. charges; Romain 18 Dec 2026)
     facts: [
-      L("60 m² + mezzanines", "60 m² + galleries", "60 m² + Galerien", "60 m² + galériák"),
+      L("70 m² + mezzanines", "70 m² + galleries", "70 m² + Galerien", "70 m² + galériák"),
       L("2 studios indépendants", "2 independent studios", "2 unabhängige Studios", "2 önálló stúdió"),
-      L("Studio A · 43 m²", "Studio A · 43 m²", "Studio A · 43 m²", "A stúdió · 43 m²"),
-      L("Studio B · 27 m²", "Studio B · 27 m²", "Studio B · 27 m²", "B stúdió · 27 m²"),
+      L("Studio A · 35 m²", "Studio A · 35 m²", "Studio A · 35 m²", "A stúdió · 35 m²"),
+      L("Studio B · 35 m²", "Studio B · 35 m²", "Studio B · 35 m²", "B stúdió · 35 m²"),
       L("Meublés", "Furnished", "Möbliert", "Bútorozott"),
     ],
     short: L(
@@ -549,10 +549,10 @@ export const projects = [
       "A zsidónegyed szívében két önálló stúdió saját bejárattal és galériával. Két egység, két bevétel.",
     ),
     desc: L(
-      "Un appartement de 60 m² plus mezzanines, divisé en deux studios indépendants : le Studio A de 43 m² et le Studio B de 27 m². Chaque studio a sa propre entrée, une kitchenette, une salle d'eau et une mezzanine pour dormir avec son propre escalier. Hauts plafonds, parquet point de Hongrie, meublés. Deux lots séparés, deux revenus séparés.",
-      "A 60 m² apartment plus galleries, divided into two independent studios: Studio A of 43 m² and Studio B of 27 m². Each studio has its own entrance, kitchenette, shower room and a mezzanine sleeping gallery reached by its own staircase. High ceilings, herringbone parquet and furnished interiors. Two separate units, two separate incomes.",
-      "Eine 60 m² große Wohnung plus Galerien, aufgeteilt in zwei unabhängige Studios: Studio A mit 43 m² und Studio B mit 27 m². Jedes Studio hat einen eigenen Eingang, Küchenzeile, Duschbad und eine Schlafgalerie mit eigener Treppe. Hohe Decken, Fischgrätparkett, möbliert. Zwei getrennte Einheiten, zwei getrennte Einnahmen.",
-      "60 m²-es lakás galériákkal, két önálló stúdióra osztva: a 43 m²-es A és a 27 m²-es B stúdió. Mindkettőnek saját bejárata, teakonyhája, zuhanyzója és saját lépcsős alvógalériája van. Magas belmagasság, halszálkaparketta, bútorozva. Két külön egység, két külön bevétel.",
+      "Un appartement de 70 m² plus mezzanines, divisé en deux studios indépendants de 35 m² chacun (surfaces des baux). Chaque studio a sa propre entrée, une kitchenette, une salle d'eau et une mezzanine pour dormir avec son propre escalier. Hauts plafonds, parquet point de Hongrie, meublés. Deux lots séparés, deux revenus séparés.",
+      "A 70 m² apartment plus galleries, divided into two independent studios of 35 m² each (areas as stated in the leases). Each studio has its own entrance, kitchenette, shower room and a mezzanine sleeping gallery reached by its own staircase. High ceilings, herringbone parquet and furnished interiors. Two separate units, two separate incomes.",
+      "Eine 70 m² große Wohnung plus Galerien, aufgeteilt in zwei unabhängige Studios mit je 35 m² (Flächen laut Mietverträgen). Jedes Studio hat einen eigenen Eingang, Küchenzeile, Duschbad und eine Schlafgalerie mit eigener Treppe. Hohe Decken, Fischgrätparkett, möbliert. Zwei getrennte Einheiten, zwei getrennte Einnahmen.",
+      "70 m²-es lakás galériákkal, két önálló, egyenként 35 m²-es stúdióra osztva (a bérleti szerződések szerinti alapterületek). Mindkettőnek saját bejárata, teakonyhája, zuhanyzója és saját lépcsős alvógalériája van. Magas belmagasság, halszálkaparketta, bútorozva. Két külön egység, két külön bevétel.",
     ),
     districtText: L(
       "Klauzál utca traverse le cœur d'Erzsébetváros, le VIIᵉ arrondissement et son quartier juif historique, le secteur le plus animé du centre. Klauzál tér et sa halle, Gozsdu udvar, Kazinczy utca et la Grande Synagogue sont à quelques minutes à pied ; les trams 4 et 6 sur le Grand Boulevard et le métro M2 à Blaha Lujza tér et Astoria desservent tous les campus universitaires.",
