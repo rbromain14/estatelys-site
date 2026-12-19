@@ -635,6 +635,50 @@ function contact(l) {
 }
 
 
+// Landing page for the investor-interest ad (Romain OK 19 Dec 2026 to prepare; NOT published until his "oui").
+// noindex, not in nav, not in sitemap. No figure, no return, no amount: interest only (lawyer opinion still missing).
+const INVEST = {
+  eyebrow: { fr: "Nos projets", en: "Our projects", de: "Unsere Projekte", hu: "Projektjeink" },
+  title: { fr: "Vous suivez nos projets de rénovation à Budapest et à Vienne ?", en: "Interested in our renovation projects in Budapest and Vienna?", de: "Interesse an unseren Renovierungsprojekten in Budapest und Wien?", hu: "Érdeklik budapesti és bécsi felújítási projektjeink?" },
+  lead: { fr: "Estatelys achète, rénove et revend des appartements. Laissez votre e-mail : nous vous écrivons pour vous présenter nos projets.", en: "Estatelys buys, renovates and resells apartments. Leave your email and we will write to you about our projects.", de: "Estatelys kauft, renoviert und verkauft Wohnungen. Hinterlassen Sie Ihre E-Mail, wir informieren Sie über unsere Projekte.", hu: "Az Estatelys lakásokat vásárol, felújít és értékesít. Hagyja meg e-mail-címét, és bemutatjuk projektjeinket." },
+  country: { fr: "Pays", en: "Country", de: "Land", hu: "Ország" },
+  consent: { fr: "J'accepte que mon e-mail serve à me répondre.", en: "I agree that my email is used to reply to me.", de: "Ich stimme zu, dass meine E-Mail zur Beantwortung verwendet wird.", hu: "Hozzájárulok, hogy e-mail-címemet a válaszadáshoz használják." },
+  note: { fr: "Ceci n'est pas une offre d'investissement. Aucun rendement n'est promis et aucun montant n'est demandé. Des informations ne sont communiquées qu'après échange.", en: "This is not an investment offer. No return is promised and no amount is requested. Information is shared only after we have spoken.", de: "Dies ist kein Anlageangebot. Es wird keine Rendite versprochen und kein Betrag verlangt. Informationen erhalten Sie erst nach einem Austausch.", hu: "Ez nem befektetési ajánlat. Hozamot nem ígérünk, összeget nem kérünk. Információt csak egyeztetés után adunk." },
+  msg: { fr: "Intérêt pour les projets Estatelys (page /invest/)", en: "Interest in Estatelys projects (page /invest/)", de: "Interesse an Estatelys-Projekten (Seite /invest/)", hu: "Érdeklődés az Estatelys projektjei iránt (/invest/ oldal)" },
+};
+function investPage(l) {
+  const route = "invest/";
+  const I = INVEST;
+  const body = `
+<section class="phdr dk"><div class="wrap">
+  <p class="eyebrow">${I.eyebrow[l]}</p>
+  <h1>${I.title[l]}</h1>
+  <p class="lead muted">${I.lead[l]}</p>
+</div></section>
+<section class="wrap sec0">
+  <div class="cgrid">
+    <form class="form" id="cform" data-email="${SITE.email}" data-subject="${esc(SITE.name)}"${SITE.eventsEndpoint ? ` data-endpoint="${SITE.eventsEndpoint}"` : ""} data-sent="${esc(t.formSent[l])}" data-sending="${esc(t.formSending[l])}">
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <label><span>${t.name[l]}</span><input name="name" required autocomplete="name"></label>
+      <div class="two">
+        <label><span>${t.email[l]}</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span>${I.country[l]}</span><input name="country" autocomplete="country-name"></label>
+      </div>
+      <input type="hidden" name="message" value="${esc(I.msg.en)}">
+      <label class="chk"><input type="checkbox" required> <span>${I.consent[l]}</span></label>
+      <button class="btn" type="submit">${t.send[l]}</button>
+      <p class="small muted">${I.note[l]}</p>
+    </form>
+    <aside class="pbox">
+      <p class="eyebrow">${SITE.name}</p>
+      <a class="big-l" href="mailto:${SITE.email}">${SITE.email}</a>
+      <p class="muted">${SITE.company}<br>${SITE.seat}</p>
+    </aside>
+  </div>
+</section>`;
+  return layout({ l, route, title: `${I.eyebrow[l]} | ${SITE.name}`, desc: I.lead[l], body, noindex: true });
+}
+
 function legalPage(l) {
   const route = "legal/";
   const rows = [[legal.lblName[l], `${SITE.company}<br><span class="muted small">${SITE.companyFull}</span>`], [legal.lblSeat[l], SITE.seat],
@@ -977,6 +1021,7 @@ for (const l of LANGS) {
     ...districts.items.map((d) => [`districts/${d.slug}/`, districtPage(d, l)]),
     ...(BLOG.length ? [["blog/", blogPage(l)], ...BLOG.map((a) => [`blog/${a.slug}/`, blogArticle(a, l)])] : [])];
   for (const [route, html] of pages) { write(fileFor(l, route), html); urls.push(abs(l, route)); routes.add(route); }
+  write(fileFor(l, "invest/"), investPage(l)); // noindex landing page: not in sitemap, not in nav
 }
 // RSS 2.0 feed of the blog: ONE feed, in English, at /feed.xml (for Metricool auto-posting; Romain 16 Nov 2026, Marketing)
 const RFC822 = (d) => new Date(`${d}T08:00:00Z`).toUTCString();
