@@ -729,7 +729,7 @@ ${refs.length ? `<section class="sec wrap">
 ${FOR_SALE.length ? `<section class="sec wrap noyield">
   <h2>${I.nowT[l]}</h2>
   <p class="muted">${I.nowI[l]}</p>
-  <div class="grid2" style="margin-top:28px">${FOR_SALE.map((p) => card(p, l, route)).join("")}</div>
+  <div class="grid2" style="margin-top:28px">${FOR_SALE.map((p) => card(p, l, route).replace(/<span class="yield">.*?<\/span>/g, "")).join("")}</div>
 </section>` : ""}
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
