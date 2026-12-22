@@ -636,11 +636,27 @@ function contact(l) {
 
 
 // Landing page for the investor-interest ad (Romain OK 19 Dec 2026 to prepare; NOT published until his "oui").
-// noindex, not in nav, not in sitemap. No figure, no return, no amount: interest only (lawyer opinion still missing).
+// noindex, not in nav, not in sitemap. Contact request only: no guaranteed return, no solicitation of savings.
+// Lawyer opinion on investor offers is still missing. INVEST_SHOW_TERMS stays false until Romain's OK and the lawyer's opinion.
+const INVEST_SHOW_TERMS = false;
 const INVEST = {
   eyebrow: { fr: "Nos projets", en: "Our projects", de: "Unsere Projekte", hu: "Projektjeink" },
   title: { fr: "Vous suivez nos projets de rénovation à Budapest et à Vienne ?", en: "Interested in our renovation projects in Budapest and Vienna?", de: "Interesse an unseren Renovierungsprojekten in Budapest und Wien?", hu: "Érdeklik budapesti és bécsi felújítási projektjeink?" },
   lead: { fr: "Estatelys achète, rénove et revend des appartements. Laissez votre e-mail : nous vous écrivons pour vous présenter nos projets.", en: "Estatelys buys, renovates and resells apartments. Leave your email and we will write to you about our projects.", de: "Estatelys kauft, renoviert und verkauft Wohnungen. Hinterlassen Sie Ihre E-Mail, wir informieren Sie über unsere Projekte.", hu: "Az Estatelys lakásokat vásárol, felújít és értékesít. Hagyja meg e-mail-címét, és bemutatjuk projektjeinket." },
+  whoT: { fr: "Qui sommes-nous", en: "Who we are", de: "Wer wir sind", hu: "Kik vagyunk" },
+  who: { fr: "Estatelys est le nom commercial d'Investissement Immobilier Bud Kft., société basée à Budapest. Plus de 60 appartements ont déjà retrouvé leur éclat grâce à notre équipe.", en: "Estatelys is the trade name of Investissement Immobilier Bud Kft., a company based in Budapest. Our team has already brought more than 60 apartments back to life.", de: "Estatelys ist der Handelsname der Investissement Immobilier Bud Kft. mit Sitz in Budapest. Unser Team hat bereits über 60 Wohnungen neu belebt.", hu: "Az Estatelys az Investissement Immobilier Bud Kft. kereskedelmi neve, a társaság székhelye Budapest. Csapatunk már több mint 60 lakást újított meg." },
+  stepsT: { fr: "Comment ça se passe", en: "How it works", de: "So läuft es ab", hu: "Hogyan zajlik" },
+  steps: [
+    { t: { fr: "Vous nous écrivez", en: "You write to us", de: "Sie schreiben uns", hu: "Ön ír nekünk" }, d: { fr: "Nom, e-mail, pays : le formulaire ci-dessous, ou directement par e-mail.", en: "Name, email, country: the form below, or directly by email.", de: "Name, E-Mail, Land: das Formular unten oder direkt per E-Mail.", hu: "Név, e-mail, ország: az alábbi űrlap, vagy közvetlenül e-mailben." } },
+    { t: { fr: "Nous vous répondons", en: "We reply", de: "Wir antworten", hu: "Mi válaszolunk" }, d: { fr: "Nous vous écrivons pour présenter nos projets en cours, dans la langue de votre choix.", en: "We write to present our current projects, in the language of your choice.", de: "Wir stellen Ihnen unsere laufenden Projekte vor, in der Sprache Ihrer Wahl.", hu: "Bemutatjuk folyamatban lévő projektjeinket, az Ön által választott nyelven." } },
+    { t: { fr: "Nous échangeons", en: "We talk", de: "Wir sprechen", hu: "Egyeztetünk" }, d: { fr: "Sans engagement. Les informations détaillées ne sont communiquées qu'après cet échange.", en: "No commitment. Detailed information is shared only after this exchange.", de: "Unverbindlich. Detaillierte Informationen erhalten Sie erst nach diesem Austausch.", hu: "Kötelezettség nélkül. A részletes információkat csak ezen egyeztetés után adjuk meg." } },
+  ],
+  termsT: { fr: "Ordre de grandeur de nos premiers échanges", en: "Order of magnitude from our first discussions", de: "Größenordnung aus unseren ersten Gesprächen", hu: "Első megbeszéléseink nagyságrendje" },
+  terms: { fr: ["Objectif de rendement : 10 % (objectif, non garanti)", "Mise minimale : 20 000 €", "Durée : 24 à 60 mois"], en: ["Return target: 10% (a target, not guaranteed)", "Minimum amount: €20,000", "Duration: 24 to 60 months"], de: ["Renditeziel: 10 % (Ziel, nicht garantiert)", "Mindestbetrag: 20.000 €", "Laufzeit: 24 bis 60 Monate"], hu: ["Hozamcél: 10% (cél, nem garantált)", "Minimális összeg: 20 000 €", "Futamidő: 24–60 hónap"] },
+  termsNote: { fr: "Indicatif, non contractuel, susceptible de changer. Ce n'est pas une offre.", en: "Indicative, non-binding, subject to change. This is not an offer.", de: "Unverbindlich und änderbar. Dies ist kein Angebot.", hu: "Tájékoztató jellegű, nem kötelező érvényű, változhat. Ez nem ajánlat." },
+  riskT: { fr: "À savoir", en: "Please note", de: "Bitte beachten", hu: "Fontos tudnivalók" },
+  risk: { fr: "Tout projet immobilier comporte des risques, y compris celui de perdre tout ou partie des sommes engagées. Aucun rendement n'est garanti. Cette page ne constitue ni un conseil en investissement ni une sollicitation d'épargne.", en: "Any real estate project involves risk, including the risk of losing all or part of the money committed. No return is guaranteed. This page is neither investment advice nor a solicitation of savings.", de: "Jedes Immobilienprojekt birgt Risiken, einschließlich des Risikos, den eingesetzten Betrag ganz oder teilweise zu verlieren. Keine Rendite ist garantiert. Diese Seite ist weder Anlageberatung noch eine Aufforderung zur Geldanlage.", hu: "Minden ingatlanprojekt kockázattal jár, beleértve a befektetett összeg részleges vagy teljes elvesztését. Hozam nem garantált. Ez az oldal nem befektetési tanácsadás, és nem lakossági megtakarítások gyűjtésére irányuló felhívás." },
+  formT: { fr: "Recevoir la présentation de nos projets", en: "Receive our project presentation", de: "Projektvorstellung erhalten", hu: "Projektbemutató kérése" },
   country: { fr: "Pays", en: "Country", de: "Land", hu: "Ország" },
   consent: { fr: "J'accepte que mon e-mail serve à me répondre.", en: "I agree that my email is used to reply to me.", de: "Ich stimme zu, dass meine E-Mail zur Beantwortung verwendet wird.", hu: "Hozzájárulok, hogy e-mail-címemet a válaszadáshoz használják." },
   note: { fr: "Ceci n'est pas une offre d'investissement. Aucun rendement n'est promis et aucun montant n'est demandé. Des informations ne sont communiquées qu'après échange.", en: "This is not an investment offer. No return is promised and no amount is requested. Information is shared only after we have spoken.", de: "Dies ist kein Anlageangebot. Es wird keine Rendite versprochen und kein Betrag verlangt. Informationen erhalten Sie erst nach einem Austausch.", hu: "Ez nem befektetési ajánlat. Hozamot nem ígérünk, összeget nem kérünk. Információt csak egyeztetés után adunk." },
@@ -655,7 +671,21 @@ function investPage(l) {
   <h1>${I.title[l]}</h1>
   <p class="lead muted">${I.lead[l]}</p>
 </div></section>
+<section class="sec wrap">
+  <div class="grid2">
+    <div><h2 class="h3">${I.whoT[l]}</h2><p class="muted">${I.who[l]}</p></div>
+    <div><h2 class="h3">${I.riskT[l]}</h2><p class="muted">${I.risk[l]}</p></div>
+  </div>
+  <h2 class="h3" style="margin-top:48px">${I.stepsT[l]}</h2>
+  <div class="svc">
+    ${I.steps.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
+  </div>
+${INVEST_SHOW_TERMS ? `  <h2 class="h3" style="margin-top:48px">${I.termsT[l]}</h2>
+  <ul class="muted">${I.terms[l].map((x) => `<li>${x}</li>`).join("")}</ul>
+  <p class="small muted">${I.termsNote[l]}</p>` : ""}
+</section>
 <section class="wrap sec0">
+  <h2 class="h3">${I.formT[l]}</h2>
   <div class="cgrid">
     <form class="form" id="cform" data-email="${SITE.email}" data-subject="${esc(SITE.name)}"${SITE.eventsEndpoint ? ` data-endpoint="${SITE.eventsEndpoint}"` : ""} data-sent="${esc(t.formSent[l])}" data-sending="${esc(t.formSending[l])}">
       <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
