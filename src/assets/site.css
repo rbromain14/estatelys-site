@@ -280,3 +280,4 @@ p{margin:0 0 1rem}
 
 /* WebP <picture> wrappers must not change the layout of the images they hold */
 picture{display:contents}
+.noyield .yield{display:none}
