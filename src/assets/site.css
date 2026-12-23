@@ -294,7 +294,5 @@ picture{display:contents}
 .inv-sticky{display:none}
 @media (max-width:860px){.inv-sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}body:has(.inv-sticky){padding-bottom:72px}}
 .terms-g b{white-space:nowrap}@media (max-width:860px){.terms-g b{font-size:1.7rem}}
-.inv-faq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,5vw,72px);align-items:start}
-.inv-faq h2{margin:0;position:sticky;top:110px}
-.inv-faq .rfaq summary{font-size:1.1rem;padding-right:8px}
-@media (max-width:860px){.inv-faq{grid-template-columns:1fr}.inv-faq h2{position:static}}
+.inv-faq .rfaq summary{list-style-position:inside;padding-left:0}
+.inv-faq .rfaq details p{padding-left:0}
