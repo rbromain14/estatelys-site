@@ -174,15 +174,6 @@ ${SITE.cfBeaconToken ? `<script defer src="https://static.cloudflareinsights.com
 <main id="main">
 ${body}
 </main>
-<section class="band">
-  <div class="wrap band-in">
-    <div>
-      <h2>${t.ctaBandTitle[l]}</h2>
-      <p>${t.ctaBandText[l]}</p>
-    </div>
-    <a class="btn" href="${R("contact/")}">${t.contactUs[l]}</a>
-  </div>
-</section>
 ${followBlock(l)}
 <footer class="ftr">
   <div class="wrap ftr-in">
