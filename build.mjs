@@ -93,6 +93,7 @@ function layout({ l, route, title, desc, body, image, extraHead = "", bodyClass 
     ["resources/", t.navResources[l]],
     ...(BLOG.length ? [["blog/", t.navBlog[l]]] : []),
     ["pilot/", t.navPilot[l]],
+    ["invest/", t.navInvest[l]],
     ["about/", t.navAbout[l]],
     ["contact/", t.navContact[l]],
   ];
@@ -628,7 +629,7 @@ function contact(l) {
 
 
 // Landing page for the investor-interest ad (Romain OK 19 Dec 2026 to prepare; NOT published until his "oui").
-// noindex, not in nav, not in sitemap. Contact request only: no guaranteed return, no solicitation of savings.
+// Romain 23 Dec 2026 ("vas y indexe", "il faut l'avoir dans les menus"): now indexed, in the sitemap and in the menus. Contact request only: no guaranteed return, no solicitation of savings.
 // Lawyer opinion on investor offers is still missing. INVEST_SHOW_TERMS stays false until Romain's OK and the lawyer's opinion.
 const INVEST_SHOW_TERMS = true; // Romain 23 Dec 2026: show terms, lawyer opinion waived by him. Currency shown as EUR: to be confirmed by Romain.
 const L4 = (fr, en, de, hu) => ({ fr, en, de, hu });
@@ -790,7 +791,7 @@ ${INVEST_NOW.length ? `<section class="sec wrap noyield">
     </aside>
   </div>
 </section>`;
-  return layout({ l, route, title: `${I.eyebrow[l]} | ${SITE.name}`, desc: I.lead[l], body: body + `<a class="inv-sticky btn" href="#contact">${I.cta1[l]}</a>`, noindex: true });
+  return layout({ l, route, title: `${I.eyebrow[l]} | ${SITE.name}`, desc: I.lead[l], body: body + `<a class="inv-sticky btn" href="#contact">${I.cta1[l]}</a>`, crumbs: [[t.navInvest[l], route]] });
 }
 
 function legalPage(l) {
@@ -1128,14 +1129,13 @@ cpSync("src/assets", join(OUT, "assets"), { recursive: true });
 const urls = [];
 const routes = new Set();
 for (const l of LANGS) {
-  const pages = [["", home(l)], ["projects/", projectsPage(l)], ["rentals/", rentalsPage(l)], ["about/", about(l)], ["contact/", contact(l)], ["legal/", legalPage(l)], ["resources/", resourcesPage(l)], ["pilot/", pilotPage(l)], ...(REFS.length ? [["references/", referencesPage(l)]] : []),
+  const pages = [["", home(l)], ["projects/", projectsPage(l)], ["rentals/", rentalsPage(l)], ["about/", about(l)], ["contact/", contact(l)], ["legal/", legalPage(l)], ["resources/", resourcesPage(l)], ["pilot/", pilotPage(l)], ["invest/", investPage(l)], ...(REFS.length ? [["references/", referencesPage(l)]] : []),
     ...projects.filter((p) => p.status !== "rent-only").map((p) => [`projects/${p.slug}/`, projectPage(p, l)]),
     ...rentals.items.map((it) => [it, projects.find((x) => x.slug === it.slug)]).filter(([, p]) => p).map(([it, p]) => [`rentals/${p.slug}/`, projectPage(p, l, it)]),
     ...RES_ITEMS.filter(resReady).map((it) => [`resources/${it.slug}/`, resourcePage(it, l)]),
     ...districts.items.map((d) => [`districts/${d.slug}/`, districtPage(d, l)]),
     ...(BLOG.length ? [["blog/", blogPage(l)], ...BLOG.map((a) => [`blog/${a.slug}/`, blogArticle(a, l)])] : [])];
   for (const [route, html] of pages) { write(fileFor(l, route), html); urls.push(abs(l, route)); routes.add(route); }
-  write(fileFor(l, "invest/"), investPage(l)); // noindex landing page: not in sitemap, not in nav
 }
 // RSS 2.0 feed of the blog: ONE feed, in English, at /feed.xml (for Metricool auto-posting; Romain 16 Nov 2026, Marketing)
 const RFC822 = (d) => new Date(`${d}T08:00:00Z`).toUTCString();

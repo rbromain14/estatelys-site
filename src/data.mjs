@@ -152,6 +152,7 @@ export const t = {
   navResources: { fr: "Ressources", en: "Resources", de: "Ressourcen", hu: "Források" },
   navBlog: { fr: "Blog", en: "Blog", de: "Blog", hu: "Blog" },
   navPilot: { fr: "Pilot", en: "Pilot", de: "Pilot", hu: "Pilot" },
+  navInvest: { fr: "Investisseurs", en: "Investors", de: "Investoren", hu: "Befektetők" },
   login: { fr: "Connexion", en: "Log in", de: "Anmelden", hu: "Bejelentkezés" },
   requestDemo: { fr: "Demander une démo", en: "Request a demo", de: "Demo anfragen", hu: "Bemutató kérése" },
   requestAccess: { fr: "Demander un accès", en: "Request access", de: "Zugang anfragen", hu: "Hozzáférés kérése" },
