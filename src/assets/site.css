@@ -209,6 +209,7 @@ p{margin:0 0 1rem}
 .form input,.form textarea,.form select{width:100%;background:var(--bg2);border:1px solid var(--line2);color:var(--tx);padding:14px 16px;font:300 1rem var(--sans);border-radius:0;outline:none;-webkit-appearance:none;appearance:none}
 .form select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .form input:focus,.form textarea:focus,.form select:focus{border-color:var(--gold)}
+.form .chk{display:flex;gap:10px;align-items:flex-start}.form .chk input{width:auto;margin-top:4px;-webkit-appearance:checkbox;appearance:auto;padding:0}
 .form .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media (max-width:560px){.form .two{grid-template-columns:1fr}}
 .form .btn{justify-self:start}
@@ -279,3 +280,17 @@ p{margin:0 0 1rem}
 
 /* WebP <picture> wrappers must not change the layout of the images they hold */
 picture{display:contents}
+.noyield .yield{display:none}
+.inv-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.inv-chips span{border:1px solid rgba(255,255,255,.55);color:#fff;padding:8px 16px;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.25)}
+.terms{background:var(--ink);color:#fff;padding:clamp(40px,6vw,72px) 0}
+.terms-g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+.terms-g b{display:block;font:600 clamp(2.4rem,6vw,4.4rem)/1 var(--sans);color:var(--goldbg)}
+.terms-g span{display:block;margin-top:10px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.terms-n{margin-top:28px;color:rgba(255,255,255,.65);max-width:60ch}
+.mos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:28px}
+.mos picture,.mos img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+@media (max-width:860px){.mos{grid-template-columns:repeat(2,1fr)}.terms-g{gap:12px}.terms-g span{font-size:.66rem;letter-spacing:.08em}}
+.inv-sticky{display:none}
+@media (max-width:860px){.inv-sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}body:has(.inv-sticky){padding-bottom:72px}}
+.terms-g b{white-space:nowrap}@media (max-width:860px){.terms-g b{font-size:1.7rem}}

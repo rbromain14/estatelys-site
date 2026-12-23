@@ -54,11 +54,11 @@
     if (rq) { var ta = f.querySelector("textarea"); if (ta && !ta.value) ta.value = "Resource: " + rq + "\n"; }
     f.addEventListener("submit", function (e) {
       e.preventDefault();
-      var d = new FormData(f), prop = d.get("property");
+      var d = new FormData(f), prop = d.get("property"), ctry = d.get("country") ? " [Country: " + d.get("country") + "]" : "";
       if (d.get("website")) return; // honeypot
       function mailto() {
         var subject = f.dataset.subject + (prop ? " — " + prop : "") + " — " + d.get("name");
-        var body = d.get("message") + "\n\n" + d.get("name") + "\n" + d.get("email") + (d.get("phone") ? "\n" + d.get("phone") : "");
+        var body = d.get("message") + ctry + "\n\n" + d.get("name") + "\n" + d.get("email") + (d.get("phone") ? "\n" + d.get("phone") : "");
         location.href = "mailto:" + f.dataset.email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       }
       var ep = f.dataset.endpoint;
@@ -66,7 +66,7 @@
       var btn = f.querySelector("button[type=submit]"), label = btn.textContent;
       btn.disabled = true; btn.textContent = f.dataset.sending;
       // Sent to the Apps Script web app (sheet "Contacts" + email to contact@); falls back to the email app if it does not answer "ok"
-      fetch(ep, { method: "POST", body: JSON.stringify({ type: "contact", name: d.get("name"), email: d.get("email"), phone: d.get("phone") || "", property: prop || "", message: d.get("message"), page: location.pathname, lang: document.documentElement.lang || "", ms: Date.now() - t0 }) })
+      fetch(ep, { method: "POST", body: JSON.stringify({ type: "contact", name: d.get("name"), email: d.get("email"), phone: d.get("phone") || "", property: prop || "", message: d.get("message") + ctry, page: location.pathname, lang: document.documentElement.lang || "", ms: Date.now() - t0 }) })
         .then(function (r) { return r.text(); })
         .then(function (txt) {
           if (txt.trim() !== "ok") throw new Error(txt);
