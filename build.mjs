@@ -174,15 +174,6 @@ ${SITE.cfBeaconToken ? `<script defer src="https://static.cloudflareinsights.com
 <main id="main">
 ${body}
 </main>
-<section class="band">
-  <div class="wrap band-in">
-    <div>
-      <h2>${t.ctaBandTitle[l]}</h2>
-      <p>${t.ctaBandText[l]}</p>
-    </div>
-    <a class="btn" href="${R("contact/")}">${t.contactUs[l]}</a>
-  </div>
-</section>
 ${followBlock(l)}
 <footer class="ftr">
   <div class="wrap ftr-in">
@@ -642,7 +633,7 @@ const INVEST_SHOW_TERMS = true; // Romain 23 Dec 2026: show terms, lawyer opinio
 const L4 = (fr, en, de, hu) => ({ fr, en, de, hu });
 const INVEST = {
   eyebrow: L4("Nos projets", "Our projects", "Unsere Projekte", "Projektjeink"),
-  title: L4("Participez à nos prochaines rénovations d'appartements à Budapest et à Vienne", "Take part in our next apartment renovations in Budapest and Vienna", "Beteiligen Sie sich an unseren nächsten Wohnungsrenovierungen in Budapest und Wien", "Vegyen részt következő budapesti és bécsi lakásfelújításainkban"),
+  title: L4("Participez à nos prochaines rénovations d'appartements à Budapest", "Take part in our next apartment renovations in Budapest", "Beteiligen Sie sich an unseren nächsten Wohnungsrenovierungen in Budapest", "Vegyen részt következő budapesti lakásfelújításainkban"),
   lead: L4("Plus de 60 appartements rénovés à Budapest. Nous cherchons des partenaires pour financer les prochains. Laissez votre e-mail : nous vous présentons nos projets.", "More than 60 apartments renovated in Budapest. We are looking for partners to fund the next ones. Leave your email and we will present our projects.", "Über 60 renovierte Wohnungen in Budapest. Wir suchen Partner zur Finanzierung der nächsten. Hinterlassen Sie Ihre E-Mail, wir stellen Ihnen unsere Projekte vor.", "Több mint 60 felújított lakás Budapesten. Partnereket keresünk a következők finanszírozásához. Hagyja meg e-mail-címét, és bemutatjuk projektjeinket."),
   chip1: L4("Objectif de rendement 10 %", "Return target 10%", "Renditeziel 10 %", "Hozamcél 10%"),
   chip2: L4("Dès 20 000 €", "From €20,000", "Ab 20.000 €", "20 000 €-tól"),
@@ -683,7 +674,7 @@ const INVEST = {
   faq: [
     { q: L4("Mon capital est-il garanti ?", "Is my capital guaranteed?", "Ist mein Kapital garantiert?", "Garantált a tőkém?"), a: L4("Non. Le rendement affiché est un objectif et aucun capital n'est garanti. Un projet immobilier peut prendre du retard ou rapporter moins que prévu.", "No. The return shown is a target and no capital is guaranteed. A property project can run late or earn less than planned.", "Nein. Die angegebene Rendite ist ein Ziel, und kein Kapital ist garantiert. Ein Immobilienprojekt kann sich verzögern oder weniger einbringen als geplant.", "Nem. A feltüntetett hozam cél, tőkét nem garantálunk. Egy ingatlanprojekt késhet, vagy a tervezettnél kevesebbet hozhat.") },
     { q: L4("Est-ce une offre d'investissement ?", "Is this an investment offer?", "Ist das ein Anlageangebot?", "Ez befektetési ajánlat?"), a: L4("Non. Cette page sert à prendre contact : aucun montant n'est demandé ici. Les conditions détaillées sont communiquées après échange.", "No. This page is a way to get in touch: no amount is requested here. Detailed terms are shared after we have spoken.", "Nein. Diese Seite dient der Kontaktaufnahme: Hier wird kein Betrag verlangt. Detaillierte Konditionen erhalten Sie nach einem Gespräch.", "Nem. Ez az oldal a kapcsolatfelvételre szolgál: itt összeget nem kérünk. A részletes feltételeket egyeztetés után adjuk meg.") },
-    { q: L4("Que vais-je recevoir ?", "What will I receive?", "Was erhalte ich?", "Mit fogok kapni?"), a: L4("Un e-mail de notre équipe qui présente nos projets en cours à Budapest et à Vienne, puis une proposition d'échange.", "An email from our team presenting our current projects in Budapest and Vienna, then an invitation to talk.", "Eine E-Mail unseres Teams mit unseren laufenden Projekten in Budapest und Wien und danach ein Gesprächsangebot.", "Csapatunk e-mailjét budapesti és bécsi projektjeinkről, majd egy egyeztetési javaslatot.") },
+    { q: L4("Que vais-je recevoir ?", "What will I receive?", "Was erhalte ich?", "Mit fogok kapni?"), a: L4("Un e-mail de notre équipe qui présente nos projets en cours à Budapest, puis une proposition d'échange.", "An email from our team presenting our current projects in Budapest, then an invitation to talk.", "Eine E-Mail unseres Teams mit unseren laufenden Projekten in Budapest und danach ein Gesprächsangebot.", "Csapatunk e-mailjét budapesti projektjeinkről, majd egy egyeztetési javaslatot.") },
     { q: L4("Dans quelles langues puis-je écrire ?", "Which languages can I write in?", "In welchen Sprachen kann ich schreiben?", "Milyen nyelven írhatok?"), a: L4("En français, anglais, allemand ou hongrois.", "In French, English, German or Hungarian.", "Auf Französisch, Englisch, Deutsch oder Ungarisch.", "Franciául, angolul, németül vagy magyarul.") },
     { q: L4("Que faites-vous de mon e-mail ?", "What do you do with my email?", "Was geschieht mit meiner E-Mail?", "Mit kezelnek az e-mail-címemmel?"), a: L4("Il sert uniquement à vous répondre. Responsable du traitement : Investissement Immobilier Bud Kft. (voir les mentions légales).", "It is used only to reply to you. Data controller: Investissement Immobilier Bud Kft. (see the legal notice).", "Sie wird nur zur Beantwortung verwendet. Verantwortlicher: Investissement Immobilier Bud Kft. (siehe Impressum).", "Kizárólag a válaszadáshoz használjuk. Adatkezelő: Investissement Immobilier Bud Kft. (lásd a jogi tudnivalókat).") },
   ],
