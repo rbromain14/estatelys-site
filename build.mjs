@@ -651,7 +651,7 @@ const INVEST = {
   cta2: L4("Écrire par e-mail", "Write by email", "Per E-Mail schreiben", "Írjon e-mailben"),
   stat1: L4("Appartements rénovés", "Renovated apartments", "Renovierte Wohnungen", "Felújított lakás"),
   stat2: L4("Arrondissements de Budapest", "Budapest districts", "Budapester Bezirke", "Budapesti kerület"),
-  stat3: L4("Biens en vente aujourd'hui", "Properties for sale today", "Objekte aktuell zum Verkauf", "Ma eladó ingatlan"),
+  stat3: L4("Projet en cours", "Current project", "Aktuelles Projekt", "Folyamatban lévő projekt"),
   whatT: L4("Notre métier", "What we do", "Was wir tun", "Amit csinálunk"),
   whatI: L4("Un cycle complet, géré par la même équipe.", "One complete cycle, run by the same team.", "Ein kompletter Zyklus, von demselben Team betreut.", "Egy teljes ciklus, ugyanaz a csapat viszi végig."),
   what: [
@@ -661,21 +661,21 @@ const INVEST = {
   ],
   refsT: L4("Des réalisations visibles", "Completed work", "Realisierte Projekte", "Elkészült munkáink"),
   refsAll: L4("Toutes nos références", "All our references", "Alle Referenzen", "Összes referenciánk"),
-  nowT: L4("Nos projets en cours", "Our current projects", "Unsere aktuellen Projekte", "Folyamatban lévő projektjeink"),
-  nowI: L4("Appartements actuellement proposés à la vente.", "Apartments currently offered for sale.", "Wohnungen, die derzeit zum Verkauf stehen.", "Jelenleg eladásra kínált lakások."),
+  nowT: L4("Notre projet en cours", "Our current project", "Unser aktuelles Projekt", "Folyamatban lévő projektünk"),
+  nowI: L4("Appartement actuellement proposé à la vente.", "Apartment currently offered for sale.", "Wohnung, die derzeit zum Verkauf steht.", "Jelenleg eladásra kínált lakás."),
   teamT: L4("L'équipe derrière les projets", "The team behind the projects", "Das Team hinter den Projekten", "A projektek mögötti csapat"),
   teamKeys: ["funding", "sourcing", "projects", "legal"],
   stepsT: L4("Comment ça se passe", "How it works", "So läuft es ab", "Hogyan zajlik"),
   steps: [
     { t: L4("Vous nous écrivez", "You write to us", "Sie schreiben uns", "Ön ír nekünk"), d: L4("Nom, e-mail, pays : le formulaire ci-dessous, ou directement par e-mail.", "Name, email, country: the form below, or directly by email.", "Name, E-Mail, Land: das Formular unten oder direkt per E-Mail.", "Név, e-mail, ország: az alábbi űrlap, vagy közvetlenül e-mailben.") },
-    { t: L4("Nous vous répondons", "We reply", "Wir antworten", "Mi válaszolunk"), d: L4("Nous vous écrivons pour présenter nos projets en cours, dans la langue de votre choix.", "We write to present our current projects, in the language of your choice.", "Wir stellen Ihnen unsere laufenden Projekte vor, in der Sprache Ihrer Wahl.", "Bemutatjuk folyamatban lévő projektjeinket, az Ön által választott nyelven.") },
+    { t: L4("Nous vous répondons", "We reply", "Wir antworten", "Mi válaszolunk"), d: L4("Nous vous écrivons pour présenter notre projet en cours, dans la langue de votre choix.", "We write to present our current project, in the language of your choice.", "Wir stellen Ihnen unser laufendes Projekt vor, in der Sprache Ihrer Wahl.", "Bemutatjuk folyamatban lévő projektünket, az Ön által választott nyelven.") },
     { t: L4("Nous échangeons", "We talk", "Wir sprechen", "Egyeztetünk"), d: L4("Sans engagement. Les informations détaillées ne sont communiquées qu'après cet échange.", "No commitment. Detailed information is shared only after this exchange.", "Unverbindlich. Detaillierte Informationen erhalten Sie erst nach diesem Austausch.", "Kötelezettség nélkül. A részletes információkat csak ezen egyeztetés után adjuk meg.") },
   ],
   faqT: L4("Questions fréquentes", "Frequently asked questions", "Häufige Fragen", "Gyakori kérdések"),
   faq: [
     { q: L4("Mon capital est-il garanti ?", "Is my capital guaranteed?", "Ist mein Kapital garantiert?", "Garantált a tőkém?"), a: L4("Non. Le rendement affiché est un objectif et aucun capital n'est garanti. Un projet immobilier peut prendre du retard ou rapporter moins que prévu.", "No. The return shown is a target and no capital is guaranteed. A property project can run late or earn less than planned.", "Nein. Die angegebene Rendite ist ein Ziel, und kein Kapital ist garantiert. Ein Immobilienprojekt kann sich verzögern oder weniger einbringen als geplant.", "Nem. A feltüntetett hozam cél, tőkét nem garantálunk. Egy ingatlanprojekt késhet, vagy a tervezettnél kevesebbet hozhat.") },
     { q: L4("Est-ce une offre d'investissement ?", "Is this an investment offer?", "Ist das ein Anlageangebot?", "Ez befektetési ajánlat?"), a: L4("Non. Cette page sert à prendre contact : aucun montant n'est demandé ici. Les conditions détaillées sont communiquées après échange.", "No. This page is a way to get in touch: no amount is requested here. Detailed terms are shared after we have spoken.", "Nein. Diese Seite dient der Kontaktaufnahme: Hier wird kein Betrag verlangt. Detaillierte Konditionen erhalten Sie nach einem Gespräch.", "Nem. Ez az oldal a kapcsolatfelvételre szolgál: itt összeget nem kérünk. A részletes feltételeket egyeztetés után adjuk meg.") },
-    { q: L4("Que vais-je recevoir ?", "What will I receive?", "Was erhalte ich?", "Mit fogok kapni?"), a: L4("Un e-mail de notre équipe qui présente nos projets en cours à Budapest, puis une proposition d'échange.", "An email from our team presenting our current projects in Budapest, then an invitation to talk.", "Eine E-Mail unseres Teams mit unseren laufenden Projekten in Budapest und danach ein Gesprächsangebot.", "Csapatunk e-mailjét budapesti projektjeinkről, majd egy egyeztetési javaslatot.") },
+    { q: L4("Que vais-je recevoir ?", "What will I receive?", "Was erhalte ich?", "Mit fogok kapni?"), a: L4("Un e-mail de notre équipe qui présente notre projet en cours à Budapest, puis une proposition d'échange.", "An email from our team presenting our current project in Budapest, then an invitation to talk.", "Eine E-Mail unseres Teams mit unserem laufenden Projekt in Budapest und danach ein Gesprächsangebot.", "Csapatunk e-mailjét budapesti projektünkről, majd egy egyeztetési javaslatot.") },
     { q: L4("Dans quelles langues puis-je écrire ?", "Which languages can I write in?", "In welchen Sprachen kann ich schreiben?", "Milyen nyelven írhatok?"), a: L4("En français, anglais, allemand ou hongrois.", "In French, English, German or Hungarian.", "Auf Französisch, Englisch, Deutsch oder Ungarisch.", "Franciául, angolul, németül vagy magyarul.") },
     { q: L4("Que faites-vous de mon e-mail ?", "What do you do with my email?", "Was geschieht mit meiner E-Mail?", "Mit kezelnek az e-mail-címemmel?"), a: L4("Il sert uniquement à vous répondre. Responsable du traitement : Investissement Immobilier Bud Kft. (voir les mentions légales).", "It is used only to reply to you. Data controller: Investissement Immobilier Bud Kft. (see the legal notice).", "Sie wird nur zur Beantwortung verwendet. Verantwortlicher: Investissement Immobilier Bud Kft. (siehe Impressum).", "Kizárólag a válaszadáshoz használjuk. Adatkezelő: Investissement Immobilier Bud Kft. (lásd a jogi tudnivalókat).") },
   ],
@@ -690,6 +690,7 @@ const INVEST = {
   note: L4("Ceci n'est pas une offre ferme. Les rendements sont des objectifs, non garantis. Aucun montant n'est demandé ici ; les conditions détaillées sont communiquées après échange.", "This is not a firm offer. Returns are targets, not guarantees. No amount is requested here; detailed terms are shared after we have spoken.", "Dies ist kein verbindliches Angebot. Renditen sind Ziele, keine Garantien. Hier wird kein Betrag verlangt; Konditionen erhalten Sie nach einem Gespräch.", "Ez nem kötelező érvényű ajánlat. A hozamok célok, nem garanciák. Itt összeget nem kérünk; a részletes feltételeket egyeztetés után adjuk meg."),
   msg: L4("Intérêt pour les projets Estatelys (page /invest/)", "Interest in Estatelys projects (page /invest/)", "Interesse an Estatelys-Projekten (Seite /invest/)", "Érdeklődés az Estatelys projektjei iránt (/invest/ oldal)"),
 };
+const INVEST_NOW = FOR_SALE.filter((p) => p.slug === "stollar-bela-22"); // Romain 23 Dec 2026: "en projet on a que Stollar"
 function investPage(l) {
   const route = "invest/";
   const I = INVEST;
@@ -721,7 +722,7 @@ function investPage(l) {
   <div class="wrap stats-in">
     <div><b>60+</b><span>${I.stat1[l]}</span></div>
     <div><b class="sm">I · II · V · VI · VII · VIII · XIII</b><span>${I.stat2[l]}</span></div>
-    <div><b>${FOR_SALE.length}</b><span>${I.stat3[l]}</span></div>
+    <div><b>${INVEST_NOW.length}</b><span>${I.stat3[l]}</span></div>
     <div><b class="sm">FR · EN · DE · HU</b><span>${t.stat4[l]}</span></div>
   </div>
 </section>
@@ -740,10 +741,10 @@ ${refs.length ? `<section class="sec wrap">
   <h2>${I.galT[l]}</h2>
   <div class="mos">${refs.flatMap((r) => [2, 3].map((n) => img1(l, route, `refs/${r.slug}-${n}`, `${r.name}, Budapest`))).join("")}</div>
 </section>` : ""}
-${FOR_SALE.length ? `<section class="sec wrap noyield">
+${INVEST_NOW.length ? `<section class="sec wrap noyield">
   <h2>${I.nowT[l]}</h2>
   <p class="muted">${I.nowI[l]}</p>
-  <div class="grid2" style="margin-top:28px">${FOR_SALE.map((p) => card(p, l, route).replace(/<span class="yield">.*?<\/span>/g, "")).join("")}</div>
+  <div class="grid2" style="margin-top:28px">${INVEST_NOW.map((p) => card(p, l, route).replace(/<span class="yield">.*?<\/span>/g, "")).join("")}</div>
 </section>` : ""}
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
