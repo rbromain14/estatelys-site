@@ -272,6 +272,13 @@ export const t = {
     de: "Als Immobilienhändler finden wir Wohnungen mit hohem Potenzial in historischen Vierteln. Als Projektmanager steuern wir die gesamte Renovierung: Planung, Genehmigungen, Bau und Einrichtung.",
     hu: "Ingatlanbefektetőként nagy potenciálú lakásokat keresünk a történelmi negyedekben. Projektmenedzserként a teljes felújítást irányítjuk: tervezés, engedélyek, kivitelezés és berendezés.",
   },
+  // Romain, 23 Dec 2026 (card "Petit ajout de texte"): one factual sentence on Vienna, no property, no photo.
+  approach3: {
+    fr: "Nous étudions également des projets de rénovation à Vienne. Aucun bien viennois n'est proposé à la vente pour le moment.",
+    en: "We are also studying renovation projects in Vienna. No Vienna property is offered for sale at this time.",
+    de: "Wir prüfen außerdem Renovierungsprojekte in Wien. Derzeit wird keine Wiener Immobilie zum Verkauf angeboten.",
+    hu: "Bécsben is vizsgálunk felújítási projekteket. Jelenleg nincs eladásra kínált bécsi ingatlan.",
+  },
   approach2: {
     fr: "Le résultat : des biens qui marient le charme des immeubles du XIXᵉ siècle au confort contemporain.",
     en: "The result: homes that combine the charm of 19th-century buildings with contemporary comfort.",
