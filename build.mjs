@@ -769,9 +769,9 @@ ${FOR_SALE.length ? `<section class="sec wrap noyield">
     ${I.steps.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
   </div>
 </section>
-<section class="sec wrap rfaq">
+<section class="sec wrap inv-faq">
   <h2>${I.faqT[l]}</h2>
-  ${I.faq.map((f) => `<details><summary>${f.q[l]}</summary><p>${f.a[l]}</p></details>`).join("")}
+  <div class="rfaq">${I.faq.map((f) => `<details><summary>${f.q[l]}</summary><p>${f.a[l]}</p></details>`).join("")}</div>
 </section>
 <section class="wrap sec0" id="contact">
   <h2>${I.formT[l]}</h2>

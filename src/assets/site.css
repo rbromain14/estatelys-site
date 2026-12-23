@@ -294,3 +294,5 @@ picture{display:contents}
 .inv-sticky{display:none}
 @media (max-width:860px){.inv-sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}body:has(.inv-sticky){padding-bottom:72px}}
 .terms-g b{white-space:nowrap}@media (max-width:860px){.terms-g b{font-size:1.7rem}}
+.inv-faq .rfaq summary{list-style-position:inside;padding-left:0}
+.inv-faq .rfaq details p{padding-left:0}
