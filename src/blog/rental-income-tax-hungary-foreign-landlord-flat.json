@@ -1,0 +1,127 @@
+{
+ "slug": "rental-income-tax-hungary-foreign-landlord-flat",
+ "date": "2026-12-25",
+ "updated": "2026-12-25",
+ "cover": "rakoczi-03",
+ "coverAlt": {
+  "fr": "Photo du Rákóczi út 40, Budapest VII",
+  "en": "Photo of Rákóczi út 40, Budapest VII",
+  "de": "Foto der Rákóczi út 40, Budapest VII",
+  "hu": "Fotó a Rákóczi út 40-ről, Budapest VII."
+ },
+ "title": {
+  "fr": "Impôt sur les loyers en Hongrie : ce que doit savoir un bailleur d'un appartement à Budapest",
+  "en": "Tax on rental income in Hungary: what a Budapest flat landlord should know",
+  "de": "Steuer auf Mieteinnahmen in Ungarn: Was Vermieter einer Wohnung in Budapest wissen sollten",
+  "hu": "Bérbeadás adózása Magyarországon: amit a budapesti lakás tulajdonosának tudnia kell"
+ },
+ "seoTitle": {
+  "fr": "Impôt sur les loyers en Hongrie, Budapest | Estatelys",
+  "en": "Rental income tax in Hungary, Budapest | Estatelys",
+  "de": "Steuer auf Mieteinnahmen Ungarn, Budapest | Estatelys",
+  "hu": "Bérbeadás adózása, Budapest | Estatelys"
+ },
+ "summary": {
+  "fr": "Impôt de 15 %, acomptes trimestriels, forfait de 10 % ou frais réels, charges refacturées : les règles de la NAV pour taxer un loyer d'appartement à Budapest.",
+  "en": "15% tax, quarterly advances, 10% flat deduction or actual costs, passed-on charges: the NAV rules for taxing flat rent in Budapest.",
+  "de": "15 % Steuer, vierteljährliche Vorauszahlungen, 10 % Pauschale oder tatsächliche Kosten, weitergegebene Kosten: die NAV-Regeln für die Besteuerung der Wohnungsmiete in Budapest.",
+  "hu": "15%-os adó, negyedéves előleg, 10%-os költséghányad vagy tényleges költségek, továbbhárított díjak: a NAV szabályai a budapesti lakás bérleti díjának adózásáról."
+ },
+ "sections": [
+  {
+   "h": {
+    "fr": "L'essentiel",
+    "en": "The short version",
+    "de": "Das Wichtigste auf einen Blick",
+    "hu": "Röviden"
+   },
+   "body": {
+    "fr": "- **Le loyer d'un logement est imposé à 15 % d'impôt sur le revenu (szja)**, payé par acomptes trimestriels, au plus tard le 12 du mois suivant le trimestre [1].\n- **Deux méthodes de calcul** : forfait de 10 % de frais (impôt sur 90 % du loyer, sans justificatifs) ou frais réels sur factures, amortissement compris [1][2].\n- **Les charges refacturées au locataire pour des services de tiers** (eau, électricité, charges communes) ne sont pas du revenu pour le bailleur [2].\n- **Un bailleur étranger a les mêmes choix et obligations qu'un bailleur hongrois**, car le revenu est imposé dans l'État où se trouve le bien [3].\n- Ce guide est une information générale, pas un conseil fiscal : faites valider votre cas (convention fiscale, résidence, déclaration dans votre pays) par un comptable hongrois.",
+    "en": "- **Rent from a residential flat is taxed at 15% personal income tax (szja)**, paid in quarterly advances, due by the 12th of the month after each quarter [1].\n- **Two ways to compute it**: a 10% flat cost deduction (tax on 90% of the rent, no receipts needed) or actual costs backed by invoices, depreciation included [1][2].\n- **Charges passed on to the tenant for third-party services** (water, electricity, common charges) are not income for the landlord [2].\n- **A foreign landlord has the same choices and filing duties as a Hungarian one**, because the income is taxed in the state where the property is located [3].\n- This guide is general information, not tax advice: have a Hungarian accountant check your own case (tax treaty, residence, reporting in your home country).",
+    "de": "- **Die Miete einer Wohnung wird mit 15 % Einkommensteuer (szja) besteuert**, gezahlt in vierteljährlichen Vorauszahlungen, fällig bis zum 12. des Folgemonats nach dem Quartal [1].\n- **Zwei Berechnungsarten**: pauschal 10 % Kosten (Steuer auf 90 % der Miete, ohne Belege) oder tatsächliche Kosten mit Rechnungen, einschließlich Abschreibung [1][2].\n- **An den Mieter weitergegebene Kosten für Leistungen Dritter** (Wasser, Strom, Gemeinschaftskosten) sind für den Vermieter kein Einkommen [2].\n- **Ein ausländischer Vermieter hat dieselben Wahlmöglichkeiten und Pflichten wie ein ungarischer**, weil das Einkommen im Staat der belegenen Immobilie besteuert wird [3].\n- Dieser Leitfaden ist eine allgemeine Information, keine Steuerberatung: Lassen Sie Ihren Fall (Doppelbesteuerungsabkommen, Wohnsitz, Erklärung im Heimatland) von einem ungarischen Steuerberater prüfen.",
+    "hu": "- **A lakás bérleti díját 15% személyi jövedelemadó (szja) terheli**, negyedéves adóelőlegként, a negyedévet követő hónap 12. napjáig [1].\n- **Két számítási mód**: 10%-os költséghányad (a bevétel 90%-a után fizet adót, igazolás nélkül) vagy számlákkal igazolt tényleges költségek, értékcsökkenéssel együtt [1][2].\n- **A bérlőre továbbhárított, harmadik fél szolgáltatásaiért fizetett díjak** (víz, villany, közös költség) a bérbeadónak nem bevétel [2].\n- **A külföldi bérbeadónak ugyanazok a választási lehetőségei és kötelezettségei, mint a magyarnak**, mert a jövedelem az ingatlan fekvése szerinti államban adózik [3].\n- Ez az útmutató általános tájékoztatás, nem adótanács: egyedi esetét (adóegyezmény, illetőség, otthoni bevallás) kérje ki magyar könyvelő véleményét."
+   }
+  },
+  {
+   "h": {
+    "fr": "Le taux et les acomptes",
+    "en": "The rate and the advances",
+    "de": "Steuersatz und Vorauszahlungen",
+    "hu": "Az adókulcs és az adóelőleg"
+   },
+   "body": {
+    "fr": "Selon la page NAV « Lakáskiadás » (datée du 14 oct. 2026), le revenu locatif est imposé à 15 % : « a jövedelem után 15 százalék személyi jövedelemadót kell fizetnie negyedévenkénti adóelőleg formájában » [1]. L'acompte se paie « a következő hónap 12. napjáig », soit le 12 du mois qui suit le trimestre. Si le locataire est une société ou un entrepreneur individuel, c'est lui qui retient l'acompte et remet une attestation au bailleur [1].\n\nLe revenu locatif est classé comme revenu d'activité indépendante et entre dans la base de l'impôt annuel déclaré à la déclaration [1].",
+    "en": "According to the NAV page \"Lakáskiadás\" (dated 14 Oct 2026), rental income is taxed at 15%: \"a jövedelem után 15 százalék személyi jövedelemadót kell fizetnie negyedévenkénti adóelőleg formájában\" [1]. The advance is due \"a következő hónap 12. napjáig\", that is the 12th of the month after the quarter. If the tenant is a company or a sole trader, it withholds the advance and gives the landlord a certificate [1].\n\nRental income is classed as self-employment-type income and goes into the annual tax base declared on the tax return [1].",
+    "de": "Laut der NAV-Seite „Lakáskiadás“ (Stand 14.10.2026) wird Mieteinkommen mit 15 % besteuert: „a jövedelem után 15 százalék személyi jövedelemadót kell fizetnie negyedévenkénti adóelőleg formájában“ [1]. Die Vorauszahlung ist „a következő hónap 12. napjáig“ fällig, also bis zum 12. des Monats nach dem Quartal. Ist der Mieter ein Unternehmen oder Einzelunternehmer, behält er die Vorauszahlung ein und stellt dem Vermieter eine Bescheinigung aus [1].\n\nMieteinkommen gilt als Einkommen aus selbständiger Tätigkeit und fließt in die jährliche Bemessungsgrundlage ein, die in der Steuererklärung angegeben wird [1].",
+    "hu": "A NAV „Lakáskiadás” oldala (2026. október 14.) szerint a bérbeadásból származó jövedelmet 15% adó terheli: „a jövedelem után 15 százalék személyi jövedelemadót kell fizetnie negyedévenkénti adóelőleg formájában” [1]. Az előleg „a következő hónap 12. napjáig” esedékes, vagyis a negyedévet követő hónap 12-éig. Ha a bérlő cég vagy egyéni vállalkozó, ő vonja le az előleget, és igazolást ad a bérbeadónak [1].\n\nA bérbeadásból származó jövedelem önálló tevékenységből származó jövedelemnek számít, és az éves adóalapba kerül, amelyet a bevallásban kell szerepeltetni [1]."
+   }
+  },
+  {
+   "h": {
+    "fr": "Forfait de 10 % ou frais réels",
+    "en": "10% flat deduction or actual costs",
+    "de": "10 % Pauschale oder tatsächliche Kosten",
+    "hu": "10%-os költséghányad vagy tényleges költségek"
+   },
+   "body": {
+    "fr": "**Forfait** : on considère que 90 % du loyer est du revenu (« a bevétel 90 százaléka »), sans conserver de justificatifs ; la NAV le présente comme adapté aux locations sans frais particuliers [1]. Dans le livret NAV de 2022, ce choix vaut pour toutes les recettes d'activité indépendante de l'année : on ne peut pas passer aux frais réels pour la même année [3].\n\n**Frais réels** : charges payées et justifiées par facture, dont entretien, réparations, rénovation, charges d'eau et d'énergie et amortissement (értékcsökkenés) [1][2].\n\nExemple chiffré pour illustrer (montants fictifs) : un loyer de 1 000 € par mois, soit 12 000 € par an. Au forfait, la base est de 10 800 € et l'impôt de 15 % est de 1 620 € par an. Si les frais réels justifiés sont de 4 000 €, la base est de 8 000 € et l'impôt de 1 200 €. Le meilleur choix dépend donc des travaux et de l'amortissement.",
+    "en": "**Flat deduction**: 90% of the rent is treated as income (\"a bevétel 90 százaléka\"), with no receipts to keep; NAV presents it as suited to lets without particular costs [1]. In NAV's 2022 booklet, the choice applies to all self-employment revenue of that year: you cannot switch to actual costs for the same year [3].\n\n**Actual costs**: expenses paid and backed by invoices, including maintenance, repairs, renovation, water and energy charges and depreciation (értékcsökkenés) [1][2].\n\nWorked example for illustration (fictitious figures): rent of €1,000 a month, €12,000 a year. With the flat deduction the base is €10,800 and the 15% tax is €1,620 a year. With documented actual costs of €4,000 the base is €8,000 and the tax €1,200. Which is better therefore depends on works and depreciation.",
+    "de": "**Pauschale**: 90 % der Miete gelten als Einkommen („a bevétel 90 százaléka“), Belege müssen nicht aufbewahrt werden; die NAV nennt sie geeignet für Vermietungen ohne besondere Kosten [1]. Laut NAV-Broschüre von 2022 gilt die Wahl für alle Einnahmen aus selbständiger Tätigkeit dieses Jahres: Für dasselbe Jahr kann man nicht zu den tatsächlichen Kosten wechseln [3].\n\n**Tatsächliche Kosten**: bezahlte und mit Rechnung belegte Ausgaben, darunter Instandhaltung, Reparaturen, Renovierung, Wasser- und Energiekosten und Abschreibung (értékcsökkenés) [1][2].\n\nRechenbeispiel zur Veranschaulichung (fiktive Zahlen): 1.000 € Miete im Monat, 12.000 € im Jahr. Mit der Pauschale beträgt die Basis 10.800 € und die Steuer von 15 % 1.620 € im Jahr. Bei belegten tatsächlichen Kosten von 4.000 € beträgt die Basis 8.000 € und die Steuer 1.200 €. Was besser ist, hängt also von Arbeiten und Abschreibung ab.",
+    "hu": "**Költséghányad**: a bérleti díj 90%-át kell jövedelemnek tekinteni („a bevétel 90 százaléka”), igazolásokat nem kell őrizni; a NAV külön költség nélküli bérbeadásra ajánlja [1]. A NAV 2022-es tájékoztatója szerint a választás az adott év minden önálló tevékenységből származó bevételére vonatkozik: ugyanarra az évre nem lehet áttérni a tényleges költségekre [3].\n\n**Tényleges költségek**: kifizetett és számlával igazolt kiadások, például karbantartás, javítás, felújítás, víz- és energiadíjak és az értékcsökkenés [1][2].\n\nSzámpélda szemléltetésül (kitalált összegek): havi 1000 € bérleti díj, évi 12 000 €. A költséghányaddal az adóalap 10 800 €, a 15%-os adó évi 1620 €. Igazolt 4000 € tényleges költség mellett az adóalap 8000 €, az adó 1200 €. Hogy melyik a jobb, az a felújításoktól és az értékcsökkenéstől függ."
+   }
+  },
+  {
+   "h": {
+    "fr": "Charges refacturées, social et déclaration",
+    "en": "Passed-on charges, social contribution and filing",
+    "de": "Weitergegebene Kosten, Sozialabgabe und Erklärung",
+    "hu": "Továbbhárított díjak, szociális hozzájárulás és bevallás"
+   },
+   "body": {
+    "fr": "Les charges de services tiers (eau, électricité, charges communes) refacturées au locataire ne comptent pas comme revenu du bailleur [2]. Le loyer, lui, compte.\n\nCotisation sociale (szocho) : le livret NAV de 2022 indique que le revenu de location n'est pas soumis au szocho, ni pour un résident ni pour un non-résident (art. 5 al. 2 h de la loi sur le szocho) [3]. Ce livret date de 2022 : vérifiez le texte en vigueur avec votre comptable avant de vous y fier pour 2026.\n\nUn bailleur étranger doit aussi regarder (1) la convention fiscale entre la Hongrie et son pays et (2) ce que son pays exige comme déclaration du revenu étranger. Ce guide ne couvre pas ces deux points.",
+    "en": "Charges for third-party services (water, electricity, common charges) passed on to the tenant do not count as the landlord's income [2]. The rent itself does.\n\nSocial contribution (szocho): NAV's 2022 booklet says rental income carries no szocho, for resident or non-resident individuals alike (§ 5(2)(h) of the szocho act) [3]. That booklet dates from 2022: confirm the current text with your accountant before relying on it for 2026.\n\nA foreign landlord should also look at (1) the tax treaty between Hungary and their country and (2) what their home country requires for reporting foreign income. This guide does not cover either.",
+    "de": "Kosten für Leistungen Dritter (Wasser, Strom, Gemeinschaftskosten), die an den Mieter weitergegeben werden, zählen nicht als Einkommen des Vermieters [2]. Die Miete selbst schon.\n\nSozialabgabe (szocho): Die NAV-Broschüre von 2022 nennt Mieteinkommen szocho-frei, für Inländer wie Ausländer (§ 5 Abs. 2 Buchst. h des Szocho-Gesetzes) [3]. Die Broschüre stammt von 2022: Lassen Sie den aktuellen Text von Ihrem Steuerberater bestätigen, bevor Sie sich für 2026 darauf verlassen.\n\nEin ausländischer Vermieter sollte außerdem (1) das Doppelbesteuerungsabkommen zwischen Ungarn und seinem Land und (2) die Meldepflichten für ausländische Einkünfte im Heimatland prüfen. Dieser Leitfaden behandelt beides nicht.",
+    "hu": "A bérlőre továbbhárított, harmadik fél által nyújtott szolgáltatások díja (víz, villany, közös költség) nem számít a bérbeadó bevételének [2]. Maga a bérleti díj igen.\n\nSzociális hozzájárulási adó (szocho): a NAV 2022-es tájékoztatója szerint a bérbeadásból származó jövedelem után nem kell szochót fizetni, sem belföldi, sem külföldi magánszemélynek (szocho tv. 5. § (2) h) [3]. A tájékoztató 2022-es: 2026-ra a hatályos szöveget egyeztesse könyvelőjével.\n\nKülföldi bérbeadónak érdemes megnéznie (1) a Magyarország és saját országa közötti adóegyezményt és (2) azt, hogy otthon hogyan kell bevallani a külföldi jövedelmet. Ez az útmutató egyiket sem tárgyalja."
+   }
+  },
+  {
+   "h": {
+    "fr": "Liste de contrôle avant de louer",
+    "en": "Checklist before you let",
+    "de": "Checkliste vor der Vermietung",
+    "hu": "Ellenőrzőlista bérbeadás előtt"
+   },
+   "body": {
+    "fr": "1. Choisir le forfait de 10 % ou les frais réels, en chiffrant les deux sur un an.\n2. Calendrier des acomptes : le 12 du mois suivant chaque trimestre.\n3. Conserver factures et preuves de paiement des travaux si vous choisissez les frais réels.\n4. Séparer les charges refacturées du loyer dans le bail.\n5. Faire confirmer par un comptable hongrois : convention fiscale, szocho, déclaration dans votre pays.",
+    "en": "1. Choose the 10% flat deduction or actual costs, working out both over one year.\n2. Advance calendar: the 12th of the month after each quarter.\n3. Keep invoices and proof of payment for works if you choose actual costs.\n4. Show passed-on charges separately from the rent in the lease.\n5. Have a Hungarian accountant confirm: tax treaty, szocho, reporting in your home country.",
+    "de": "1. Pauschale von 10 % oder tatsächliche Kosten wählen, beides über ein Jahr durchrechnen.\n2. Termine der Vorauszahlungen: der 12. des Monats nach jedem Quartal.\n3. Rechnungen und Zahlungsnachweise für Arbeiten aufbewahren, wenn Sie tatsächliche Kosten wählen.\n4. Weitergegebene Kosten im Mietvertrag getrennt von der Miete ausweisen.\n5. Von einem ungarischen Steuerberater bestätigen lassen: Doppelbesteuerungsabkommen, szocho, Erklärung im Heimatland.",
+    "hu": "1. Válasszon a 10%-os költséghányad és a tényleges költségek között, mindkettőt kiszámolva egy évre.\n2. Az előlegek naptára: minden negyedévet követő hónap 12-e.\n3. Őrizze meg a munkák számláit és fizetési igazolásait, ha tényleges költséget választ.\n4. A szerződésben válassza el a továbbhárított díjakat a bérleti díjtól.\n5. Egyeztessen magyar könyvelővel: adóegyezmény, szocho, otthoni bevallás."
+   }
+  }
+ ],
+ "properties": [
+  "rakoczi-40"
+ ],
+ "resources": [
+  "costs",
+  "buy",
+  "check"
+ ],
+ "sources": [
+  {
+   "title": "NAV: Lakáskiadás (page dated 14 Oct 2026)",
+   "url": "https://nav.gov.hu/Elethelyzetek-adozasa/vagyonugyek/Lakaskiadas",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "PwC Worldwide Tax Summaries: Hungary, individual income determination (last reviewed 1 Jul 2026)",
+   "url": "https://taxsummaries.pwc.com/hungary/individual/income-determination",
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "NAV information booklet 10: Ingatlan bérbeadásának és egyéb hasznosításának adózása (2022 edition)",
+   "url": "https://szigetszentmiklos.hu/uploads//documents/Nyomtatvány/10-Ingatlan-berbeadasanak-es-egyeb-hasznositasanak-adozasa-20220202-(1).pdf",
+   "seen": "2026-12-25"
+  }
+ ]
+}
