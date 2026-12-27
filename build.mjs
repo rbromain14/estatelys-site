@@ -720,7 +720,7 @@ function investPage(l) {
   const refs = REFS.filter((r) => r.photos.length);
   const members = team.members.filter((m) => I.teamKeys.includes(m.key));
   const body = `
-<section class="hero dk">
+<section class="hero hc dk">
   <picture><source type="image/webp" srcset="${A("img/refs/andrassy-53-1.webp")}"><img class="hero-img" src="${A("img/refs/andrassy-53-1.jpg")}" alt="${esc("Andrássy út 53, Budapest")}" fetchpriority="high"></picture>
   <div class="hero-fade"></div>
   <div class="wrap hero-in">
@@ -733,7 +733,7 @@ function investPage(l) {
     </div>
   </div>
 </section>
-<section class="terms dk"><div class="wrap">
+<section class="terms tc dk"><div class="wrap">
   <p class="eyebrow">${I.tbT[l]}</p>
   <div class="terms-g">${I.tb.map((x) => `<div><span>${x.k[l]}</span><b>${x.v[l]}</b></div>`).join("")}</div>
   <p class="small terms-n">${I.tbNote[l]}</p>
