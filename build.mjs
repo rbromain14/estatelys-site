@@ -643,7 +643,7 @@ const INVEST = {
     { v: "20 000 €", k: L4("À partir de", "From", "Ab", "Minimum") },
     { v: "24–60", k: L4("Mois de durée", "Months duration", "Monate Laufzeit", "Hónap futamidő") },
   ],
-  tbNote: L4("Rendement non garanti. Risque de perte en capital.", "Return not guaranteed. Risk of capital loss.", "Rendite nicht garantiert. Risiko eines Kapitalverlusts.", "A hozam nem garantált. A tőke elvesztésének kockázata fennáll."),
+  tbNote: L4("Objectif indicatif, non contractuel, susceptible de changer.", "Indicative target, not contractual, subject to change.", "Unverbindliches Ziel, nicht vertraglich, Änderungen vorbehalten.", "Tájékoztató cél, nem szerződéses, változhat."),
   cta1: L4("Recevoir nos projets", "Receive our projects", "Projekte erhalten", "Projektek kérése"),
   cta2: L4("Nous écrire", "Write to us", "Schreiben Sie uns", "Írjon nekünk"),
   statT: L4("Estatelys en chiffres", "Estatelys in figures", "Estatelys in Zahlen", "Az Estatelys számokban"),
