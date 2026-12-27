@@ -639,11 +639,11 @@ const INVEST = {
   lead: L4("Participez au financement de nos prochaines opérations immobilières aux côtés d'une équipe locale ayant déjà rénové plus de 60 appartements.", "Help fund our next property projects alongside a local team that has already renovated more than 60 apartments.", "Beteiligen Sie sich an der Finanzierung unserer nächsten Immobilienprojekte, an der Seite eines lokalen Teams, das bereits über 60 Wohnungen renoviert hat.", "Vegyen részt következő ingatlanprojektjeink finanszírozásában egy helyi csapat oldalán, amely már több mint 60 lakást újított fel."),
   tbT: L4("Les conditions", "The terms", "Die Konditionen", "A feltételek"),
   tb: [
-    { v: "10 %", k: L4("Objectif de rendement par an", "Return target per year", "Renditeziel pro Jahr", "Éves hozamcél") },
-    { v: "20 000 €", k: L4("À partir de", "From", "Ab", "Minimum") },
-    { v: "24–60", k: L4("Mois de durée", "Months duration", "Monate Laufzeit", "Hónap futamidő") },
+    { v: L4("10 %", "10 %", "10 %", "10 %"), k: L4("Objectif de rendement par an", "Return target per year", "Renditeziel pro Jahr", "Éves hozamcél") },
+    { v: L4("20 000 €", "€20,000", "20.000 €", "20 000 €"), k: L4("À partir de", "From", "Ab", "Minimum") },
+    { v: L4("24 à 60 mois", "24 to 60 months", "24 bis 60 Monate", "24–60 hónap"), k: L4("Durée", "Duration", "Laufzeit", "Futamidő") },
   ],
-  tbNote: L4("Objectif indicatif, non contractuel, susceptible de changer.", "Indicative target, not contractual, subject to change.", "Unverbindliches Ziel, nicht vertraglich, Änderungen vorbehalten.", "Tájékoztató cél, nem szerződéses, változhat."),
+  tbNote: L4("Rendement non garanti. Risque de perte en capital.", "Return not guaranteed. Risk of capital loss.", "Rendite nicht garantiert. Risiko eines Kapitalverlusts.", "A hozam nem garantált. A tőke elvesztésének kockázata fennáll."),
   cta1: L4("Recevoir nos projets", "Receive our projects", "Projekte erhalten", "Projektek kérése"),
   cta2: L4("Nous écrire", "Write to us", "Schreiben Sie uns", "Írjon nekünk"),
   statT: L4("Estatelys en chiffres", "Estatelys in figures", "Estatelys in Zahlen", "Az Estatelys számokban"),
@@ -672,11 +672,14 @@ const INVEST = {
   refsT: L4("Nos réalisations", "Our completed work", "Unsere realisierten Projekte", "Elkészült munkáink"),
   refsAll: L4("Toutes nos références", "All our references", "Alle Referenzen", "Összes referenciánk"),
   teamT: L4("L'équipe derrière les projets", "The team behind the projects", "Das Team hinter den Projekten", "A projektek mögötti csapat"),
-  teamKeys: ["funding", "sourcing", "legal", "sales", "rentals"],
+  teamKeys: ["funding", "sourcing", "projects", "legal", "sales", "rentals"],
   // Full names and the lawyer's affiliation as given by Romain, 27 Dec 2026. Short bios: shown only when filled in (key -> L4), none invented.
-  full: { funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
+  full: { projects: "Romain B.", funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
   legalTitle: L4("Avocate de l'ambassade de France, transactions immobilières", "Lawyer at the French Embassy, property transactions", "Rechtsanwältin der Französischen Botschaft, Immobilientransaktionen", "A Francia Nagykövetség ügyvédje, ingatlanügyletek"),
-  bios: {},
+  bios: {
+    projects: L4("25 ans d'expérience dans le management de projet et la gestion d'équipe pluridisciplinaire", "25 years of experience in project management and multidisciplinary team management", "25 Jahre Erfahrung in Projektmanagement und in der Führung interdisziplinärer Teams", "25 év tapasztalat projektmenedzsmentben és multidiszciplináris csapatok vezetésében"),
+  },
+  photos: { projects: "team-romain" },
   stepsT: L4("Comment ça marche", "How it works", "So funktioniert es", "Hogyan működik"),
   steps: [
     { t: L4("Vous nous écrivez", "You write to us", "Sie schreiben uns", "Ön ír nekünk"), d: L4("Le formulaire ci-dessous ou un e-mail : nom, e-mail, pays.", "The form below or an email: name, email, country.", "Das Formular unten oder eine E-Mail: Name, E-Mail, Land.", "Az alábbi űrlap vagy egy e-mail: név, e-mail, ország.") },
@@ -725,7 +728,7 @@ function investPage(l) {
 </section>
 <section class="terms dk"><div class="wrap">
   <p class="eyebrow">${I.tbT[l]}</p>
-  <div class="terms-g">${I.tb.map((x) => `<div><b>${x.v}</b><span>${x.k[l]}</span></div>`).join("")}</div>
+  <div class="terms-g">${I.tb.map((x) => `<div><span>${x.k[l]}</span><b>${x.v[l]}</b></div>`).join("")}</div>
   <p class="small terms-n">${I.tbNote[l]}</p>
 </div></section>
 <section class="stats">
@@ -747,20 +750,20 @@ function investPage(l) {
 <section class="sec wrap">
   <p class="eyebrow">${I.whatT[l]}</p>
   <h2>${I.whatI[l]}</h2>
-  <div class="svc">
+  <div class="svc al">
     ${I.what.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
   </div>
 </section>
 <section class="sec wrap">
   <h2>${I.prjT[l]}</h2>
-  <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}<br><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span>${x.study ? `<span class="btn btn-o dref-cta">${blog.caseStudy[l]} →</span>` : ""}</span></a>`).join("")}</div>
+  <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span class="dref-t"><span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}</span><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span>${x.study ? `<span class="btn btn-o dref-cta">${blog.caseStudy[l]} →</span>` : ""}</span></a>`).join("")}</div>
 </section>
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
   <p class="muted team-i">${team.intro[l]}</p>
-  <div class="team-g">${members.map((m) => `<article class="tm">
-    <div class="tm-a" aria-hidden="true">${esc(I.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>
-    <p class="tm-r">${m.key === "legal" ? I.legalTitle[l] : m.title[l]}${m.partner ? ` <span class="tm-p">${team.partner[l]}</span>` : ""}</p>
+  <div class="team-g tg-al">${members.map((m) => `<article class="tm">
+    ${I.photos[m.key] ? `<div class="tm-a tm-ph">${img1(l, route, I.photos[m.key], I.full[m.key])}</div>` : `<div class="tm-a" aria-hidden="true">${esc(I.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>`}
+    <p class="tm-r">${m.key === "legal" ? I.legalTitle[l] : m.title[l]}${m.partner ? `<span class="tm-p">${team.partner[l]}</span>` : ""}</p>
     <h3>${esc(I.full[m.key])}</h3>
     <p class="muted small">${m.text[l]}</p>
     ${I.bios[m.key] ? `<p class="muted small tm-b">${I.bios[m.key][l]}</p>` : ""}
@@ -768,7 +771,7 @@ function investPage(l) {
 </section>
 <section class="sec wrap">
   <h2>${I.stepsT[l]}</h2>
-  <div class="svc">
+  <div class="svc al">
     ${I.steps.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
   </div>
 </section>
@@ -939,7 +942,15 @@ function resourcePage(it, l) {
 
 // ── blog ─────────────────────────────────────────────────────
 const bImg = (l, route, name, alt, sizes) => (name.startsWith("refs/") ? img1(l, route, name, alt) : img(l, route, name, alt, "", sizes));
-const bTable = (tb, l) => (tb && tb.rows && tb.rows[l] ? `<div class="rtbl"><table><thead><tr>${tb.head[l].map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${tb.rows[l].map((row) => `<tr>${row.map((c, i) => (i === 0 ? `<th scope="row">${md(String(c)).replace(/^<p>|<\/p>$/g, "")}</th>` : `<td>${md(String(c)).replace(/^<p>|<\/p>$/g, "")}</td>`)).join("")}</tr>`).join("")}</tbody></table></div>` : "");
+const isNum = (c) => /^\**[≈\s\d\u00a0.,]+\s?(Ft|€)\**$/.test(String(c).trim());
+const nb = (c) => String(c).replace(/(\d)\s(Ft|€)/g, "$1\u00a0$2").replace(/≈\s/g, "≈\u00a0");
+const bTable = (tb, l) => {
+  if (!(tb && tb.rows && tb.rows[l])) return "";
+  const rows = tb.rows[l];
+  const numCol = tb.head[l].map((_, i) => i > 0 && rows.some((r) => isNum(r[i])));
+  const cell = (c, i) => `${md(nb(c)).replace(/^<p>|<\/p>$/g, "")}`;
+  return `<div class="rtbl"><table><thead><tr>${tb.head[l].map((h, i) => `<th${numCol[i] ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr>${row.map((c, i) => (i === 0 ? `<th scope="row">${cell(String(c), i)}</th>` : `<td${isNum(c) ? ' class="num"' : ""}>${cell(String(c), i)}</td>`)).join("")}</tr>`).join("")}</tbody></table></div>`;
+};
 const readMin = (a, l) => Math.max(1, Math.round(a.sections.map((x) => x.body[l]).join(" ").split(/\s+/).length / 200));
 function blogPage(l) {
   const route = "blog/";

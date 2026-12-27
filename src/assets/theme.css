@@ -288,3 +288,11 @@ a.soc-b:hover{background:var(--tx);color:var(--bg)}
 .tag-uo{top:auto;bottom:14px;background:#7a1f1f;color:#fff}
 .uo{color:#e7c9a0;font-weight:600}
 .uo-box{display:inline-block;background:#7a1f1f;color:#fff;font-weight:600;padding:6px 10px;margin:0 0 10px}
+.tm-ph{overflow:hidden;padding:0}.tm-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tg-al .tm-p{display:table;margin:6px 0 0}
+@supports (grid-template-rows:subgrid){.tg-al .tm{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:10px}.tg-al .tm-a{align-self:start}}
+.team-g.tg-al{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.team-g.tg-al{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.team-g.tg-al{grid-template-columns:1fr}}
+.rtbl th.num{text-align:right;white-space:nowrap}.rtbl td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.rtbl table{min-width:0}.rtbl th,.rtbl td{padding:10px 8px;font-size:.82rem}}
