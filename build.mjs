@@ -672,7 +672,11 @@ const INVEST = {
   refsT: L4("Nos réalisations", "Our completed work", "Unsere realisierten Projekte", "Elkészült munkáink"),
   refsAll: L4("Toutes nos références", "All our references", "Alle Referenzen", "Összes referenciánk"),
   teamT: L4("L'équipe derrière les projets", "The team behind the projects", "Das Team hinter den Projekten", "A projektek mögötti csapat"),
-  teamKeys: ["funding", "sourcing", "projects", "legal"],
+  teamKeys: ["funding", "sourcing", "legal", "sales", "rentals"],
+  // Full names and the lawyer's affiliation as given by Romain, 27 Dec 2026. Short bios: shown only when filled in (key -> L4), none invented.
+  full: { funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
+  legalTitle: L4("Avocate de l'ambassade de France, transactions immobilières", "Lawyer at the French Embassy, property transactions", "Rechtsanwältin der Französischen Botschaft, Immobilientransaktionen", "A Francia Nagykövetség ügyvédje, ingatlanügyletek"),
+  bios: {},
   stepsT: L4("Comment ça marche", "How it works", "So funktioniert es", "Hogyan működik"),
   steps: [
     { t: L4("Vous nous écrivez", "You write to us", "Sie schreiben uns", "Ön ír nekünk"), d: L4("Le formulaire ci-dessous ou un e-mail : nom, e-mail, pays.", "The form below or an email: name, email, country.", "Das Formular unten oder eine E-Mail: Name, E-Mail, Land.", "Az alábbi űrlap vagy egy e-mail: név, e-mail, ország.") },
@@ -753,10 +757,11 @@ function investPage(l) {
   <h2>${I.teamT[l]}</h2>
   <p class="muted team-i">${team.intro[l]}</p>
   <div class="team-g">${members.map((m) => `<article class="tm">
-    <div class="tm-a" aria-hidden="true">${esc(m.name.replace(/\./g, "").split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>
-    <p class="tm-r">${m.title[l]}${m.partner ? ` <span class="tm-p">${team.partner[l]}</span>` : ""}</p>
-    <h3>${esc(m.name)}</h3>
+    <div class="tm-a" aria-hidden="true">${esc(I.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>
+    <p class="tm-r">${m.key === "legal" ? I.legalTitle[l] : m.title[l]}${m.partner ? ` <span class="tm-p">${team.partner[l]}</span>` : ""}</p>
+    <h3>${esc(I.full[m.key])}</h3>
     <p class="muted small">${m.text[l]}</p>
+    ${I.bios[m.key] ? `<p class="muted small tm-b">${I.bios[m.key][l]}</p>` : ""}
   </article>`).join("")}</div>
 </section>
 <section class="sec wrap">
