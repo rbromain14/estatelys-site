@@ -71,10 +71,10 @@
         "hu": "A számok"
       },
       "body": {
-        "fr": "Chiffres du projet, hors frais d'acquisition, frais de vente et impôt sur le résultat.",
-        "en": "Project figures, before acquisition costs, selling costs and income tax.",
-        "de": "Projektzahlen, vor Erwerbskosten, Verkaufskosten und Ertragsteuer.",
-        "hu": "A projekt számai, a vételi költségek, az eladási költségek és a nyereségadó előtt."
+        "fr": "Chiffres du projet en euros, tels qu'ils figurent dans le bilan du projet. Le coût total comprend l'achat, les frais d'acquisition, les travaux, le mobilier et les charges.",
+        "en": "Project figures in euros, as shown in the project's balance sheet. Total cost includes the purchase, acquisition costs, works, furniture and running costs.",
+        "de": "Projektzahlen in Euro, wie in der Projektbilanz ausgewiesen. Die Gesamtkosten umfassen Kauf, Erwerbskosten, Arbeiten, Möbel und laufende Kosten.",
+        "hu": "A projekt számai euróban, a projektmérleg szerint. A teljes költség tartalmazza a vételt, a vételi költségeket, a munkákat, a bútort és a működési költségeket."
       },
       "table": {
         "head": {
@@ -103,89 +103,169 @@
           "fr": [
             [
               "Prix d'achat",
-              "125 970 000 Ft",
-              "≈ 1 211 000 Ft"
+              "323 000 €",
+              "≈ 3 106 €"
             ],
             [
               "Travaux et matériaux",
-              "62 017 152 Ft",
-              "≈ 596 000 Ft"
+              "161 503 €",
+              "≈ 1 553 €"
             ],
             [
               "Mobilier",
-              "9 989 760 Ft",
-              "≈ 96 000 Ft"
+              "26 015 €",
+              "≈ 250 €"
+            ],
+            [
+              "**Coût total du projet**",
+              "**554 400 €**",
+              "≈ 5 331 €"
             ],
             [
               "Prix de vente",
-              "250 142 000 Ft",
-              "≈ 2 405 000 Ft"
+              "691 000 €",
+              "≈ 6 644 €"
+            ],
+            [
+              "Frais de vente",
+              "35 243 €",
+              ""
+            ],
+            [
+              "**Marge après financement, avant impôts (7,6 % du coût, 6,1 % du prix de vente)**",
+              "**42 247 €**",
+              ""
+            ],
+            [
+              "**Bénéfice net (5,9 % du coût)**",
+              "**32 652 €**",
+              ""
             ]
           ],
           "en": [
             [
               "Purchase price",
-              "125,970,000 Ft",
-              "≈ 1,211,000 Ft"
+              "323,000 €",
+              "≈ 3,106 €"
             ],
             [
               "Works and materials",
-              "62,017,152 Ft",
-              "≈ 596,000 Ft"
+              "161,503 €",
+              "≈ 1,553 €"
             ],
             [
               "Furniture",
-              "9,989,760 Ft",
-              "≈ 96,000 Ft"
+              "26,015 €",
+              "≈ 250 €"
+            ],
+            [
+              "**Total project cost**",
+              "**554,400 €**",
+              "≈ 5,331 €"
             ],
             [
               "Sale price",
-              "250,142,000 Ft",
-              "≈ 2,405,000 Ft"
+              "691,000 €",
+              "≈ 6,644 €"
+            ],
+            [
+              "Selling costs",
+              "35,243 €",
+              ""
+            ],
+            [
+              "**Margin after financing, before tax (7.6% of cost, 6.1% of sale price)**",
+              "**42,247 €**",
+              ""
+            ],
+            [
+              "**Net profit (5.9% of cost)**",
+              "**32,652 €**",
+              ""
             ]
           ],
           "de": [
             [
               "Kaufpreis",
-              "125.970.000 Ft",
-              "≈ 1.211.000 Ft"
+              "323.000 €",
+              "≈ 3.106 €"
             ],
             [
               "Arbeiten und Material",
-              "62.017.152 Ft",
-              "≈ 596.000 Ft"
+              "161.503 €",
+              "≈ 1.553 €"
             ],
             [
               "Möbel",
-              "9.989.760 Ft",
-              "≈ 96.000 Ft"
+              "26.015 €",
+              "≈ 250 €"
+            ],
+            [
+              "**Gesamtkosten des Projekts**",
+              "**554.400 €**",
+              "≈ 5.331 €"
             ],
             [
               "Verkaufspreis",
-              "250.142.000 Ft",
-              "≈ 2.405.000 Ft"
+              "691.000 €",
+              "≈ 6.644 €"
+            ],
+            [
+              "Verkaufskosten",
+              "35.243 €",
+              ""
+            ],
+            [
+              "**Marge nach Finanzierung, vor Steuern (7,6 % der Kosten, 6,1 % des Verkaufspreises)**",
+              "**42.247 €**",
+              ""
+            ],
+            [
+              "**Nettogewinn (5,9 % der Kosten)**",
+              "**32.652 €**",
+              ""
             ]
           ],
           "hu": [
             [
               "Vételár",
-              "125 970 000 Ft",
-              "≈ 1 211 000 Ft"
+              "323 000 €",
+              "≈ 3 106 €"
             ],
             [
               "Munkák és anyagok",
-              "62 017 152 Ft",
-              "≈ 596 000 Ft"
+              "161 503 €",
+              "≈ 1 553 €"
             ],
             [
               "Bútor",
-              "9 989 760 Ft",
-              "≈ 96 000 Ft"
+              "26 015 €",
+              "≈ 250 €"
+            ],
+            [
+              "**A projekt teljes költsége**",
+              "**554 400 €**",
+              "≈ 5 331 €"
             ],
             [
               "Eladási ár",
-              "250 142 000 Ft",
-              "≈ 2 405 000 Ft"
+              "691 000 €",
+              "≈ 6 644 €"
+            ],
+            [
+              "Eladási költségek",
+              "35 243 €",
+              ""
+            ],
+            [
+              "**Árrés a finanszírozás után, adó előtt (a költség 7,6 %-a, az eladási ár 6,1 %-a)**",
+              "**42 247 €**",
+              ""
+            ],
+            [
+              "**Nettó nyereség (a költség 5,9 %-a)**",
+              "**32 652 €**",
+              ""
             ]
           ]
         }
