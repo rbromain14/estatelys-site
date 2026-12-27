@@ -296,3 +296,5 @@ picture{display:contents}
 .terms-g b{white-space:nowrap}@media (max-width:860px){.terms-g b{font-size:1.7rem}}
 .inv-faq .rfaq summary{list-style-position:inside;padding-left:0}
 .inv-faq .rfaq details p{padding-left:0}
+
+.svc.two{grid-template-columns:repeat(2,1fr)}@media (max-width:860px){.svc.two{grid-template-columns:1fr}}
