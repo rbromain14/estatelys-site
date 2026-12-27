@@ -646,6 +646,13 @@ const INVEST = {
   tbNote: L4("Rendement non garanti. Risque de perte en capital.", "Return not guaranteed. Risk of capital loss.", "Rendite nicht garantiert. Risiko eines Kapitalverlusts.", "A hozam nem garantált. A tőke elvesztésének kockázata fennáll."),
   cta1: L4("Recevoir nos projets", "Receive our projects", "Projekte erhalten", "Projektek kérése"),
   cta2: L4("Nous écrire", "Write to us", "Schreiben Sie uns", "Írjon nekünk"),
+  kpis: [
+    { v: L4("12 ans", "12 years", "12 Jahre", "12 év"), k: L4("Années d'expérience", "Years of experience", "Jahre Erfahrung", "Év tapasztalat") },
+    { v: L4("12 M€", "€12M", "12 Mio. €", "12 M€"), k: L4("Volume immobilier réalisé", "Property volume completed", "Realisiertes Immobilienvolumen", "Megvalósított ingatlanvolumen") },
+    { v: L4("1,5 M€", "€1.5M", "1,5 Mio. €", "1,5 M€"), k: L4("Capitaux levés", "Capital raised", "Eingeworbenes Kapital", "Bevont tőke") },
+    { v: L4("500 k€", "€500k", "500 Tsd. €", "500 e€"), k: L4("Capitaux remboursés", "Capital repaid", "Zurückgezahltes Kapital", "Visszafizetett tőke") },
+    { v: L4("24 mois", "24 months", "24 Monate", "24 hónap"), k: L4("Durée moyenne", "Average duration", "Durchschnittliche Laufzeit", "Átlagos futamidő") },
+  ],
   statT: L4("Estatelys en chiffres", "Estatelys in figures", "Estatelys in Zahlen", "Az Estatelys számokban"),
   stat1: L4("Appartements rénovés", "Renovated apartments", "Renovierte Wohnungen", "Felújított lakás"),
   stat2: L4("Arrondissements de Budapest", "Budapest districts", "Budapester Bezirke", "Budapesti kerület"),
@@ -738,6 +745,9 @@ function investPage(l) {
     <div><b class="sm">I · II · V · VI · VII · VIII · XIII</b><span>${I.stat2[l]}</span></div>
     <div><b>${I.prj.length}</b><span>${I.stat3[l]}</span></div>
     <div><b class="sm">FR · EN · DE · HU</b><span>${t.stat4[l]}</span></div>
+  </div>
+  <div class="wrap stats-in five">
+    ${I.kpis.map((x) => `<div><b>${x.v[l]}</b><span>${x.k[l]}</span></div>`).join("")}
   </div>
 </section>
 <section class="sec wrap">
