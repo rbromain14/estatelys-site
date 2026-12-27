@@ -1,0 +1,202 @@
+{
+  "slug": "case-study-paulay-ede-18-renovation-budapest",
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "rank": 2,
+  "cover": "refs/paulay-ede-18-1",
+  "coverAlt": {
+    "fr": "Paulay Ede 18 après rénovation, Budapest VI",
+    "en": "Paulay Ede 18 after renovation, Budapest VI",
+    "de": "Paulay Ede 18 nach der Renovierung, Budapest VI",
+    "hu": "Paulay Ede 18 felújítás után, Budapest VI."
+  },
+  "gallery": [
+    "refs/paulay-ede-18-2",
+    "refs/paulay-ede-18-3",
+    "refs/paulay-ede-18-4"
+  ],
+  "reference": "paulay-ede-18",
+  "title": {
+    "fr": "Paulay Ede 18 : rénover et revendre 104 m² près de l'Opéra",
+    "en": "Paulay Ede 18: renovating and reselling 104 m² near the Opera",
+    "de": "Paulay Ede 18: 104 m² nahe der Oper renovieren und verkaufen",
+    "hu": "Paulay Ede 18: 104 m² felújítása és eladása az Opera közelében"
+  },
+  "seoTitle": {
+    "fr": "Étude de cas : rénover un 104 m² près de l'Opéra | Estatelys",
+    "en": "Case study: renovating 104 m² near the Opera | Estatelys",
+    "de": "Fallstudie: 104 m² nahe der Oper renoviert | Estatelys",
+    "hu": "Esettanulmány: 104 m² felújítása az Opera közelében | Estatelys"
+  },
+  "summary": {
+    "fr": "Un 104 m² au 3ᵉ étage, rénové et vendu à Terézváros, Budapest VI : le bien, le calendrier et les chiffres du plan de projet.",
+    "en": "A 104 m² flat on the 3rd floor, renovated and sold in Terézváros, Budapest VI: the property, the timeline and the project-plan figures.",
+    "de": "Eine 104 m² große Wohnung im 3. Stock, renoviert und verkauft in Terézváros, Budapest VI: Objekt, Zeitplan und Zahlen des Projektplans.",
+    "hu": "104 m²-es lakás a 3. emeleten, felújítva és eladva Terézvárosban, Budapest VI.: az ingatlan, az ütemezés és a projektterv számai."
+  },
+  "sections": [
+    {
+      "h": {
+        "fr": "Le bien",
+        "en": "The property",
+        "de": "Das Objekt",
+        "hu": "Az ingatlan"
+      },
+      "body": {
+        "fr": "Un appartement de 104 m² au 3ᵉ étage d'un immeuble historique de Paulay Ede utca, à Terézváros (VIᵉ arrondissement), à deux pas de l'Opéra et de l'avenue Andrássy. Deux chambres, chacune avec sa salle de bains, dont une avec dressing ; orientation sud-est ; hauteur sous plafond d'environ 3,5 m ; moulures restaurées ; pompe à chaleur avec plancher chauffant et plafonds rafraîchissants ; domotique.",
+        "en": "A 104 m² flat on the 3rd floor of a historic building on Paulay Ede utca, in Terézváros (6th district), steps from the Opera and Andrássy Avenue. Two bedrooms, each with its own bathroom, one with a walk-in wardrobe; south-east facing; ceiling height of about 3.5 m; restored mouldings; heat pump with underfloor heating and cooling ceilings; smart-home controls.",
+        "de": "Eine 104 m² große Wohnung im 3. Stock eines historischen Hauses in der Paulay Ede utca in Terézváros (6. Bezirk), wenige Schritte von Oper und Andrássy út. Zwei Schlafzimmer mit jeweils eigenem Bad, eines mit Ankleide; Südost-Ausrichtung; Deckenhöhe rund 3,5 m; restaurierter Stuck; Wärmepumpe mit Fußbodenheizung und Kühldecken; Smart Home.",
+        "hu": "104 m²-es lakás egy történelmi bérház 3. emeletén a Paulay Ede utcában, Terézvárosban (VI. kerület), pár lépésre az Operától és az Andrássy úttól. Két hálószoba, mindkettő saját fürdőszobával, az egyik gardróbbal; délkeleti fekvés; kb. 3,5 m belmagasság; felújított stukkók; hőszivattyú padlófűtéssel és hűtőmennyezettel; okosotthon."
+      }
+    },
+    {
+      "h": {
+        "fr": "Le calendrier",
+        "en": "The timeline",
+        "de": "Der Zeitplan",
+        "hu": "Az ütemezés"
+      },
+      "body": {
+        "fr": "- 30 mai 2025 : début des travaux.\n- Novembre 2026 : l'appartement est vendu.",
+        "en": "- 30 May 2025: works start.\n- November 2026: the flat is sold.",
+        "de": "- 30. Mai 2025: Beginn der Arbeiten.\n- November 2026: die Wohnung ist verkauft.",
+        "hu": "- 2025. május 30.: a munkák kezdete.\n- 2026. november: a lakás elkelt."
+      }
+    },
+    {
+      "h": {
+        "fr": "Les chiffres",
+        "en": "The figures",
+        "de": "Die Zahlen",
+        "hu": "A számok"
+      },
+      "body": {
+        "fr": "Chiffres du plan de projet (estimations), hors frais d'acquisition, frais de vente et impôt sur le résultat.",
+        "en": "Project-plan figures (estimates), before acquisition costs, selling costs and income tax.",
+        "de": "Zahlen des Projektplans (Schätzungen), vor Erwerbskosten, Verkaufskosten und Ertragsteuer.",
+        "hu": "A projektterv számai (becslések), a vételi költségek, az eladási költségek és a nyereségadó előtt."
+      },
+      "table": {
+        "head": {
+          "fr": [
+            "",
+            "Montant",
+            "Au m²"
+          ],
+          "en": [
+            "",
+            "Amount",
+            "Per m²"
+          ],
+          "de": [
+            "",
+            "Betrag",
+            "Pro m²"
+          ],
+          "hu": [
+            "",
+            "Összeg",
+            "m²-enként"
+          ]
+        },
+        "rows": {
+          "fr": [
+            [
+              "Prix d'achat",
+              "125 970 000 Ft",
+              "≈ 1 211 000 Ft"
+            ],
+            [
+              "Travaux et matériaux",
+              "62 017 152 Ft",
+              "≈ 596 000 Ft"
+            ],
+            [
+              "Mobilier",
+              "9 989 760 Ft",
+              "≈ 96 000 Ft"
+            ],
+            [
+              "Prix de vente",
+              "250 142 000 Ft",
+              "≈ 2 405 000 Ft"
+            ]
+          ],
+          "en": [
+            [
+              "Purchase price",
+              "125,970,000 Ft",
+              "≈ 1,211,000 Ft"
+            ],
+            [
+              "Works and materials",
+              "62,017,152 Ft",
+              "≈ 596,000 Ft"
+            ],
+            [
+              "Furniture",
+              "9,989,760 Ft",
+              "≈ 96,000 Ft"
+            ],
+            [
+              "Sale price",
+              "250,142,000 Ft",
+              "≈ 2,405,000 Ft"
+            ]
+          ],
+          "de": [
+            [
+              "Kaufpreis",
+              "125.970.000 Ft",
+              "≈ 1.211.000 Ft"
+            ],
+            [
+              "Arbeiten und Material",
+              "62.017.152 Ft",
+              "≈ 596.000 Ft"
+            ],
+            [
+              "Möbel",
+              "9.989.760 Ft",
+              "≈ 96.000 Ft"
+            ],
+            [
+              "Verkaufspreis",
+              "250.142.000 Ft",
+              "≈ 2.405.000 Ft"
+            ]
+          ],
+          "hu": [
+            [
+              "Vételár",
+              "125 970 000 Ft",
+              "≈ 1 211 000 Ft"
+            ],
+            [
+              "Munkák és anyagok",
+              "62 017 152 Ft",
+              "≈ 596 000 Ft"
+            ],
+            [
+              "Bútor",
+              "9 989 760 Ft",
+              "≈ 96 000 Ft"
+            ],
+            [
+              "Eladási ár",
+              "250 142 000 Ft",
+              "≈ 2 405 000 Ft"
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "properties": [],
+  "resources": [
+    "reno",
+    "check",
+    "costs"
+  ],
+  "sources": []
+}
