@@ -666,7 +666,8 @@ const INVEST = {
   cta2: L4("Écrire par e-mail", "Write by email", "Per E-Mail schreiben", "Írjon e-mailben"),
   stat1: L4("Appartements rénovés", "Renovated apartments", "Renovierte Wohnungen", "Felújított lakás"),
   stat2: L4("Arrondissements de Budapest", "Budapest districts", "Budapester Bezirke", "Budapesti kerület"),
-  stat3: L4("Projet en cours", "Current project", "Aktuelles Projekt", "Folyamatban lévő projekt"),
+  statT: L4("Estatelys en chiffres", "Estatelys in figures", "Estatelys in Zahlen", "Az Estatelys számokban"),
+  stat3: L4("Projets présentés", "Projects shown", "Gezeigte Projekte", "Bemutatott projekt"),
   whatT: L4("Notre métier", "What we do", "Was wir tun", "Amit csinálunk"),
   whatI: L4("Un cycle complet, géré par la même équipe.", "One complete cycle, run by the same team.", "Ein kompletter Zyklus, von demselben Team betreut.", "Egy teljes ciklus, ugyanaz a csapat viszi végig."),
   what: [
@@ -734,10 +735,11 @@ function investPage(l) {
   <p class="small terms-n">${I.tbNote[l]}</p>
 </div></section>
 <section class="stats">
+  <div class="wrap"><p class="eyebrow" style="padding-top:36px">${I.statT[l]}</p></div>
   <div class="wrap stats-in">
     <div><b>60+</b><span>${I.stat1[l]}</span></div>
     <div><b class="sm">I · II · V · VI · VII · VIII · XIII</b><span>${I.stat2[l]}</span></div>
-    <div><b>${INVEST_NOW.length}</b><span>${I.stat3[l]}</span></div>
+    <div><b>${I.prj.length}</b><span>${I.stat3[l]}</span></div>
     <div><b class="sm">FR · EN · DE · HU</b><span>${t.stat4[l]}</span></div>
   </div>
 </section>
