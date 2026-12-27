@@ -575,11 +575,11 @@ function about(l) {
   <p class="eyebrow">${team.eyebrow[l]}</p>
   <h2>${team.title[l]}</h2>
   <p class="muted team-i">${team.intro[l]}</p>
-  <div class="team-g">${team.members.map((m) => `<article class="tm">
-    <div class="tm-a" aria-hidden="true">${m.name ? esc(m.name.replace(/\./g, "").split(" ").map((w) => w[0]).join("").slice(0, 2)) : "·"}</div>
-    <p class="tm-r">${m.title[l]}${m.partner ? ` <span class="tm-p">${team.partner[l]}</span>` : ""}</p>
-    ${m.name ? `<h3>${esc(m.name)}</h3>` : ""}
-    <p class="muted small">${m.text[l]}</p>
+  <div class="team-g tg-al">${team.members.map((m) => `<article class="tm">
+    ${INVEST.photos[m.key] ? `<div class="tm-a tm-ph">${img1(l, route, INVEST.photos[m.key], INVEST.full[m.key])}</div>` : `<div class="tm-a" aria-hidden="true">${esc(INVEST.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>`}
+    <p class="tm-r">${m.key === "legal" ? INVEST.legalTitle[l] : m.title[l]}${m.partner ? `<span class="tm-p">${team.partner[l]}</span>` : ""}</p>
+    <h3>${esc(INVEST.full[m.key])}</h3>
+    ${INVEST.bios[m.key] ? `<p class="muted small tm-b">${INVEST.bios[m.key][l]}</p>` : `<p class="muted small">${m.text[l]}</p>`}
   </article>`).join("")}</div>
 </section>
 ${partnersBlock(l, route)}
