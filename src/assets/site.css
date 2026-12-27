@@ -310,6 +310,8 @@ picture{display:contents}
 @media (max-width:560px){.stats-in.five b{font-size:1.45rem;white-space:nowrap}}
 .stats-in.five b{font-size:clamp(1.45rem,2.3vw,2.2rem);white-space:nowrap}
 
+/* /invest/ project cards: title, facts and button on the same line across the three cards */
+@media (min-width:761px){@supports (grid-template-rows:subgrid){.grid3.prj>.dref{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:8px}.grid3.prj .dref-t{display:contents}.grid3.prj .dref-cta{align-self:start;justify-self:start;margin-top:8px}}}
 /* /invest/: centred hero and conditions band, compact enough to show the figures on arrival */
 .hero.hc{min-height:0;align-items:center}
 .hero.hc .hero-in{padding-top:clamp(100px,14vh,130px);padding-bottom:clamp(36px,6vh,64px);text-align:center}
