@@ -749,10 +749,6 @@ function investPage(l) {
   <h2>${I.prjT[l]}</h2>
   <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}<br><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span></span></a>`).join("")}</div>
 </section>
-${refs.length ? `<section class="sec wrap">
-  <div class="sec-h"><h2>${I.refsT[l]}</h2><a class="link" href="${R("references/")}">${I.refsAll[l]} <i class="arr">→</i></a></div>
-  <div class="grid2">${refs.map((r) => `<a class="dref" href="${R("references/")}#ref-${r.slug}">${img1(l, route, `refs/${r.slug}-1`, `${r.name}, Budapest`)}<span><strong>${esc(r.name)}</strong>${r.year ? ` · ${r.year}` : ""}${r.area ? ` · ${r.area} m²` : ""}</span></a>`).join("")}</div>
-</section>` : ""}
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
   <p class="muted team-i">${team.intro[l]}</p>
