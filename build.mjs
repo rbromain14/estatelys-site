@@ -495,7 +495,7 @@ function projectPage(p, l, rent = null) {
       ${!p.rent && p.priceM2 ? `<p class="muted">${p.priceM2} / m²</p>` : ""}
       ${p.yield ? `<dl><div><dt>${t.rent[l]}</dt><dd>${eur(p.rent, l)}</dd></div><div><dt>${t.yield[l]}</dt><dd>${pct(p.yield, l)}</dd></div></dl>` : ""}
       ${existsSync(`src/assets/brochures/${p.slug}-${l}.pdf`) ? `<a class="btn wfull" href="${asset(l, route, `assets/brochures/${p.slug}-${l}.pdf`)}" download data-ev="brochure">${t.brochureDl[l]}</a>` : `<a class="btn wfull" href="${R("contact/")}?p=${encodeURIComponent(p.name)}">${t.askInfo[l]}</a>`}
-      <a class="btn btn-o wfull" href="${R("contact/")}?p=${encodeURIComponent(p.name)}">${t.visit[l]}</a>
+      ${p.soldBadge ? "" : `<a class="btn btn-o wfull" href="${R("contact/")}?p=${encodeURIComponent(p.name)}">${t.visit[l]}</a>`}
       <p class="small muted">${p.rent ? "" : (p.priceFromHuf ? t.eurNote : t.hufNote)[l]}</p>
     </aside>`}
   </div>

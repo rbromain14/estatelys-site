@@ -96,5 +96,28 @@
       "de": "Komplettrenovierung, neuer Grundriss · 3 Schlafzimmer, 2 Bäder",
       "hu": "Teljes felújítás, új alaprajz · 3 hálószoba, 2 fürdőszoba"
     }
+  },
+  {
+    "slug": "paulay-ede-18",
+    "name": "Paulay Ede 18",
+    "district": {
+      "fr": "VIᵉ arrondissement",
+      "en": "6th district",
+      "de": "6. Bezirk",
+      "hu": "VI. kerület"
+    },
+    "photos": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg"
+    ],
+    "area": 104,
+    "works": {
+      "fr": "Vendu · 3ᵉ étage · 2 chambres, chacune avec sa salle de bains",
+      "en": "Sold · 3rd floor · 2 bedrooms, each with its own bathroom",
+      "de": "Verkauft · 3. Stock · 2 Schlafzimmer, jeweils mit eigenem Bad",
+      "hu": "Eladva · 3. emelet · 2 hálószoba, mindkettő saját fürdőszobával"
+    }
   }
 ]
