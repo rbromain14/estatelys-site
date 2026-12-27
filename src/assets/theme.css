@@ -47,7 +47,8 @@ h2{font-size:clamp(2rem,4vw,3.4rem)}
 .card-m{aspect-ratio:3/2;border-bottom:1px solid var(--tx)}
 .card-b{padding:20px 22px}
 .card-b h3{font-size:1.7rem}
-.card-f{border-top:1px solid var(--tx);margin:16px -22px -20px;padding:14px 22px;display:grid;grid-template-columns:1fr auto}
+.card-b .muted{margin-bottom:16px}
+.card-f{border-top:1px solid var(--tx);margin:auto -22px -20px;min-height:62px;box-sizing:border-box;align-items:center;padding:14px 22px;display:grid;grid-template-columns:1fr auto}
 .price{font-family:var(--disp);font-weight:700;color:var(--tx);font-size:1.5rem;font-variant-numeric:tabular-nums}
 .yield{text-transform:none;letter-spacing:0;font-size:.9rem;background:var(--goldbg);padding:4px 8px}
 .tag{background:var(--goldbg);color:#111;border:0;text-transform:none;letter-spacing:0;font-weight:600;font-size:.8rem}
