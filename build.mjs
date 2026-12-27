@@ -756,7 +756,7 @@ function investPage(l) {
 </section>
 <section class="sec wrap">
   <h2>${I.prjT[l]}</h2>
-  <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span class="dref-t"><span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}</span><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span>${x.study ? `<span class="btn btn-o dref-cta">${blog.caseStudy[l]} →</span>` : ""}</span></a>`).join("")}</div>
+  <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span class="dref-t"><span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}</span><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span>${x.study ? `<span class="btn dref-cta">${blog.caseStudy[l]} →</span>` : ""}</span></a>`).join("")}</div>
 </section>
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
