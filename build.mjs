@@ -713,7 +713,7 @@ function investPage(l) {
     <p class="lead">${I.lead[l]}</p>
     <div class="row">
       <a class="btn" href="#contact">${I.cta1[l]}</a>
-      <a class="btn btn-o" href="mailto:${SITE.email}">${I.cta2[l]}</a>
+      <a class="btn btn-o" href="#contact">${I.cta2[l]}</a>
     </div>
   </div>
 </section>
