@@ -29,10 +29,10 @@
     "hu": "Esettanulmány: 104 m² felújítása az Opera közelében | Estatelys"
   },
   "summary": {
-    "fr": "Un 104 m² au 3ᵉ étage, rénové et vendu à Terézváros, Budapest VI : le bien, le calendrier et les chiffres du plan de projet.",
-    "en": "A 104 m² flat on the 3rd floor, renovated and sold in Terézváros, Budapest VI: the property, the timeline and the project-plan figures.",
-    "de": "Eine 104 m² große Wohnung im 3. Stock, renoviert und verkauft in Terézváros, Budapest VI: Objekt, Zeitplan und Zahlen des Projektplans.",
-    "hu": "104 m²-es lakás a 3. emeleten, felújítva és eladva Terézvárosban, Budapest VI.: az ingatlan, az ütemezés és a projektterv számai."
+    "fr": "Un 104 m² au 3ᵉ étage, rénové et vendu à Terézváros, Budapest VI : le bien, le calendrier et les chiffres.",
+    "en": "A 104 m² flat on the 3rd floor, renovated and sold in Terézváros, Budapest VI: the property, the timeline and the figures.",
+    "de": "Eine 104 m² große Wohnung im 3. Stock, renoviert und verkauft in Terézváros, Budapest VI: Objekt, Zeitplan und Zahlen.",
+    "hu": "104 m²-es lakás a 3. emeleten, felújítva és eladva Terézvárosban, Budapest VI.: az ingatlan, az ütemezés és a számok."
   },
   "sections": [
     {
@@ -71,10 +71,10 @@
         "hu": "A számok"
       },
       "body": {
-        "fr": "Chiffres du plan de projet (estimations), hors frais d'acquisition, frais de vente et impôt sur le résultat.",
-        "en": "Project-plan figures (estimates), before acquisition costs, selling costs and income tax.",
-        "de": "Zahlen des Projektplans (Schätzungen), vor Erwerbskosten, Verkaufskosten und Ertragsteuer.",
-        "hu": "A projektterv számai (becslések), a vételi költségek, az eladási költségek és a nyereségadó előtt."
+        "fr": "Chiffres du projet, hors frais d'acquisition, frais de vente et impôt sur le résultat.",
+        "en": "Project figures, before acquisition costs, selling costs and income tax.",
+        "de": "Projektzahlen, vor Erwerbskosten, Verkaufskosten und Ertragsteuer.",
+        "hu": "A projekt számai, a vételi költségek, az eladási költségek és a nyereségadó előtt."
       },
       "table": {
         "head": {
