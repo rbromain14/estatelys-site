@@ -684,7 +684,7 @@ const INVEST = {
   full: { projects: "Romain BARRAL", funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
   legalTitle: L4("Avocate de l'ambassade de France, transactions immobilières", "Lawyer at the French Embassy, property transactions", "Rechtsanwältin der Französischen Botschaft, Immobilientransaktionen", "A Francia Nagykövetség ügyvédje, ingatlanügyletek"),
   bios: {
-    projects: L4("25 ans d'expérience dans le management de projet et la gestion d'équipe pluridisciplinaire", "25 years of experience in project management and multidisciplinary team management", "25 Jahre Erfahrung in Projektmanagement und in der Führung interdisziplinärer Teams", "25 év tapasztalat projektmenedzsmentben és multidiszciplináris csapatok vezetésében"),
+    projects: L4("...25 ans d'expérience dans le management de projet et la gestion d'équipe pluridisciplinaire", "...25 years of experience in project management and multidisciplinary team management", "...25 Jahre Erfahrung in Projektmanagement und in der Führung interdisziplinärer Teams", "...25 év tapasztalat projektmenedzsmentben és multidiszciplináris csapatok vezetésében"),
   },
   photos: { projects: "team-romain" },
   stepsT: L4("Comment ça marche", "How it works", "So funktioniert es", "Hogyan működik"),
@@ -775,8 +775,7 @@ function investPage(l) {
     ${I.photos[m.key] ? `<div class="tm-a tm-ph">${img1(l, route, I.photos[m.key], I.full[m.key])}</div>` : `<div class="tm-a" aria-hidden="true">${esc(I.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>`}
     <p class="tm-r">${m.key === "legal" ? I.legalTitle[l] : m.title[l]}${m.partner ? `<span class="tm-p">${team.partner[l]}</span>` : ""}</p>
     <h3>${esc(I.full[m.key])}</h3>
-    <p class="muted small">${m.text[l]}</p>
-    ${I.bios[m.key] ? `<p class="muted small tm-b">${I.bios[m.key][l]}</p>` : ""}
+    ${I.bios[m.key] ? `<p class="muted small tm-b">${I.bios[m.key][l]}</p>` : `<p class="muted small">${m.text[l]}</p>`}
   </article>`).join("")}</div>
 </section>
 <section class="sec wrap">
