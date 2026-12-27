@@ -661,7 +661,6 @@ const INVEST = {
     { v: "24–60", k: L4("Mois de durée", "Months duration", "Monate Laufzeit", "Hónap futamidő") },
   ],
   tbNote: L4("Rendement non garanti. Risque de perte en capital. Objectif indicatif, non contractuel, susceptible de changer. Conditions détaillées communiquées après échange.", "Return not guaranteed. Risk of capital loss. Indicative target, not contractual, subject to change. Detailed terms are shared after we have spoken.", "Rendite nicht garantiert. Risiko eines Kapitalverlusts. Unverbindliches Ziel, nicht vertraglich, Änderungen vorbehalten. Detaillierte Konditionen erhalten Sie nach einem Gespräch.", "A hozam nem garantált. A tőke elvesztésének kockázata fennáll. Tájékoztató cél, nem szerződéses, változhat. A részletes feltételeket egyeztetés után adjuk meg."),
-  galT: L4("Nos chantiers, avant votre arrivée", "Our work, in pictures", "Unsere Arbeit in Bildern", "Munkáink képekben"),
   cta1: L4("Recevoir nos projets", "Receive our projects", "Projekte erhalten", "Projektek kérése"),
   cta2: L4("Écrire par e-mail", "Write by email", "Per E-Mail schreiben", "Írjon e-mailben"),
   stat1: L4("Appartements rénovés", "Renovated apartments", "Renovierte Wohnungen", "Felújított lakás"),
@@ -760,10 +759,6 @@ function investPage(l) {
 ${refs.length ? `<section class="sec wrap">
   <div class="sec-h"><h2>${I.refsT[l]}</h2><a class="link" href="${R("references/")}">${I.refsAll[l]} <i class="arr">→</i></a></div>
   <div class="grid2">${refs.map((r) => `<a class="dref" href="${R("references/")}#ref-${r.slug}">${img1(l, route, `refs/${r.slug}-1`, `${r.name}, Budapest`)}<span><strong>${esc(r.name)}</strong>${r.year ? ` · ${r.year}` : ""}${r.area ? ` · ${r.area} m²` : ""}</span></a>`).join("")}</div>
-</section>` : ""}
-${refs.length ? `<section class="sec wrap">
-  <h2>${I.galT[l]}</h2>
-  <div class="mos">${refs.flatMap((r) => [2, 3].map((n) => img1(l, route, `refs/${r.slug}-${n}`, `${r.name}, Budapest`))).join("")}</div>
 </section>` : ""}
 <section class="sec wrap">
   <h2>${I.prjT[l]}</h2>
