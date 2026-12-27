@@ -665,9 +665,9 @@ const INVEST = {
   ],
   prjT: L4("Nos projets", "Our projects", "Unsere Projekte", "Projektjeink"),
   prj: [
-    { name: "Andrássy út 53", img: "refs/andrassy-53-1", st: L4("Réalisé · 2024", "Completed · 2024", "Abgeschlossen · 2024", "Elkészült · 2024"), dist: L4("VIᵉ arrondissement", "6th district", "6. Bezirk", "VI. kerület"), f: [L4("117 m²", "117 m²", "117 m²", "117 m²"), L4("Rénovation complète avec architecte d'intérieur", "Full renovation with an interior designer", "Komplettrenovierung mit Innenarchitektin", "Teljes felújítás belsőépítésszel"), L4("2 chambres + bureau, 2 salles de bains", "2 bedrooms + study, 2 bathrooms", "2 Schlafzimmer + Arbeitszimmer, 2 Bäder", "2 hálószoba + dolgozó, 2 fürdőszoba")] },
-    { name: "Paulay Ede 18", img: "paulay-01", st: L4("Vendu", "Sold", "Verkauft", "Eladva"), dist: L4("VIᵉ arrondissement", "6th district", "6. Bezirk", "VI. kerület"), f: [L4("104 m²", "104 m²", "104 m²", "104 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres, chacune avec sa salle de bains", "2 bedrooms, each with its own bathroom", "2 Schlafzimmer, jeweils mit eigenem Bad", "2 hálószoba, mindkettő saját fürdőszobával")] },
-    { name: "Stollár Béla 22", img: "stollar-01", st: L4("En cours", "In progress", "Laufend", "Folyamatban"), dist: L4("Vᵉ arrondissement", "5th district", "5. Bezirk", "V. kerület"), f: [L4("113 m²", "113 m²", "113 m²", "113 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres + bureau", "2 bedrooms + study", "2 Schlafzimmer + Büro", "2 hálószoba + dolgozó")] },
+    { name: "Andrássy út 53", href: "references/#ref-andrassy-53", img: "refs/andrassy-53-1", st: L4("Réalisé · 2024", "Completed · 2024", "Abgeschlossen · 2024", "Elkészült · 2024"), dist: L4("VIᵉ arrondissement", "6th district", "6. Bezirk", "VI. kerület"), f: [L4("117 m²", "117 m²", "117 m²", "117 m²"), L4("Rénovation complète avec architecte d'intérieur", "Full renovation with an interior designer", "Komplettrenovierung mit Innenarchitektin", "Teljes felújítás belsőépítésszel"), L4("2 chambres + bureau, 2 salles de bains", "2 bedrooms + study, 2 bathrooms", "2 Schlafzimmer + Arbeitszimmer, 2 Bäder", "2 hálószoba + dolgozó, 2 fürdőszoba")] },
+    { name: "Paulay Ede 18", href: "projects/paulay-ede-18/", img: "paulay-01", st: L4("Vendu", "Sold", "Verkauft", "Eladva"), dist: L4("VIᵉ arrondissement", "6th district", "6. Bezirk", "VI. kerület"), f: [L4("104 m²", "104 m²", "104 m²", "104 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres, chacune avec sa salle de bains", "2 bedrooms, each with its own bathroom", "2 Schlafzimmer, jeweils mit eigenem Bad", "2 hálószoba, mindkettő saját fürdőszobával")] },
+    { name: "Stollár Béla 22", href: "projects/stollar-bela-22/", img: "stollar-01", st: L4("En cours", "In progress", "Laufend", "Folyamatban"), dist: L4("Vᵉ arrondissement", "5th district", "5. Bezirk", "V. kerület"), f: [L4("113 m²", "113 m²", "113 m²", "113 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres + bureau", "2 bedrooms + study", "2 Schlafzimmer + Büro", "2 hálószoba + dolgozó")] },
   ],
   refsT: L4("Nos réalisations", "Our completed work", "Unsere realisierten Projekte", "Elkészült munkáink"),
   refsAll: L4("Toutes nos références", "All our references", "Alle Referenzen", "Összes referenciánk"),
@@ -747,7 +747,7 @@ function investPage(l) {
 </section>
 <section class="sec wrap">
   <h2>${I.prjT[l]}</h2>
-  <div class="grid3">${I.prj.map((x) => `<div class="dref">${img1(l, route, x.img, `${x.name}, Budapest`)}<span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}<br><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span></span></div>`).join("")}</div>
+  <div class="grid3">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}<br><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span></span></a>`).join("")}</div>
 </section>
 ${refs.length ? `<section class="sec wrap">
   <div class="sec-h"><h2>${I.refsT[l]}</h2><a class="link" href="${R("references/")}">${I.refsAll[l]} <i class="arr">→</i></a></div>
