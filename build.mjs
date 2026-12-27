@@ -674,7 +674,7 @@ const INVEST = {
   teamT: L4("L'équipe derrière les projets", "The team behind the projects", "Das Team hinter den Projekten", "A projektek mögötti csapat"),
   teamKeys: ["funding", "sourcing", "projects", "legal", "sales", "rentals"],
   // Full names and the lawyer's affiliation as given by Romain, 27 Dec 2026. Short bios: shown only when filled in (key -> L4), none invented.
-  full: { projects: "Romain B.", funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
+  full: { projects: "Romain BARRAL", funding: "Jeremy Ferrer", sourcing: "Yohan Royer", legal: "Zsuzsanna Pronay", sales: "Csaba Zalanyi", rentals: "Hakan Ekiz" },
   legalTitle: L4("Avocate de l'ambassade de France, transactions immobilières", "Lawyer at the French Embassy, property transactions", "Rechtsanwältin der Französischen Botschaft, Immobilientransaktionen", "A Francia Nagykövetség ügyvédje, ingatlanügyletek"),
   bios: {
     projects: L4("25 ans d'expérience dans le management de projet et la gestion d'équipe pluridisciplinaire", "25 years of experience in project management and multidisciplinary team management", "25 Jahre Erfahrung in Projektmanagement und in der Führung interdisziplinärer Teams", "25 év tapasztalat projektmenedzsmentben és multidiszciplináris csapatok vezetésében"),
