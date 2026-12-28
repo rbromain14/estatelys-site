@@ -726,7 +726,6 @@ function investPage(l) {
   const A = (p) => asset(l, route, p);
   const R = (r) => rel(l, route, l, r);
   const refs = REFS.filter((r) => r.photos.length);
-  const members = team.members.filter((m) => I.teamKeys.includes(m.key));
   const body = `
 <section class="hero hc dk">
   <picture><source type="image/webp" srcset="${A("img/refs/andrassy-53-1.webp")}"><img class="hero-img" src="${A("img/refs/andrassy-53-1.jpg")}" alt="${esc("Andrássy út 53, Budapest")}" fetchpriority="high"></picture>
@@ -783,16 +782,6 @@ function investPage(l) {
     ${I.seek.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
   </div>
   <p class="small muted" style="margin-top:20px;font-style:italic">${I.seekNote[l]}</p>
-</section>
-<section class="sec wrap team">
-  <h2>${I.teamT[l]}</h2>
-  <p class="muted team-i">${team.intro[l]}</p>
-  <div class="team-g tg-al">${members.map((m) => `<article class="tm">
-    ${I.photos[m.key] ? `<div class="tm-a tm-ph">${img1(l, route, I.photos[m.key], I.full[m.key])}</div>` : `<div class="tm-a" aria-hidden="true">${esc(I.full[m.key].split(" ").map((w) => w[0]).join("").slice(0, 2))}</div>`}
-    <p class="tm-r">${m.key === "legal" ? I.legalTitle[l] : m.title[l]}${m.partner ? `<span class="tm-p">${team.partner[l]}</span>` : ""}</p>
-    <h3>${esc(I.full[m.key])}</h3>
-    ${I.bios[m.key] ? `<p class="muted small tm-b">${I.bios[m.key][l]}</p>` : `<p class="muted small">${m.text[l]}</p>`}
-  </article>`).join("")}</div>
 </section>
 <section class="sec wrap">
   <h2>${I.stepsT[l]}</h2>
