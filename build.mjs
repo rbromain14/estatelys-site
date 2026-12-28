@@ -676,6 +676,14 @@ const INVEST = {
     { name: "Paulay Ede 18", study: true, href: "blog/case-study-paulay-ede-18-renovation-budapest/", img: "paulay-01", st: L4("Vendu · 2026", "Sold · 2026", "Verkauft · 2026", "Eladva · 2026"), dist: L4("VIᵉ arrondissement", "6th district", "6. Bezirk", "VI. kerület"), f: [L4("104 m²", "104 m²", "104 m²", "104 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres, chacune avec sa salle de bains", "2 bedrooms, each with its own bathroom", "2 Schlafzimmer, jeweils mit eigenem Bad", "2 hálószoba, mindkettő saját fürdőszobával")] },
     { name: "Stollár Béla 22", href: "projects/stollar-bela-22/", img: "stollar-01", st: L4("En cours", "In progress", "Laufend", "Folyamatban"), dist: L4("Vᵉ arrondissement", "5th district", "5. Bezirk", "V. kerület"), f: [L4("113 m²", "113 m²", "113 m²", "113 m²"), L4("3ᵉ étage", "3rd floor", "3. Stock", "3. emelet"), L4("2 chambres + bureau", "2 bedrooms + study", "2 Schlafzimmer + Büro", "2 hálószoba + dolgozó")] },
   ],
+  seekT: L4("Les projets que nous recherchons", "The projects we are looking for", "Die Projekte, die wir suchen", "A keresett projekttípusok"),
+  seekI: L4("Trois types d'opérations sur lesquels notre équipe cherche activement des opportunités à Budapest.", "Three types of operations on which our team is actively looking for opportunities in Budapest.", "Drei Arten von Vorhaben, für die unser Team in Budapest aktiv nach Gelegenheiten sucht.", "Három projekttípus, amelyekre csapatunk aktívan keres lehetőségeket Budapesten."),
+  seek: [
+    { t: L4("Hôtel boutique", "Boutique hotel", "Boutique-Hotel", "Butikhotel"), d: L4("Un petit hôtel de caractère, à acquérir et à transformer ou rénover.", "A small hotel with character, to be acquired and converted or renovated.", "Ein kleines Hotel mit Charakter, das erworben und umgebaut oder renoviert wird.", "Karakteres kis szálloda, amelyet megvásárolnánk, majd átalakítanánk vagy felújítanánk.") },
+    { t: L4("Étage entier d'appartements de luxe", "Whole floor of luxury apartments", "Ganzes Stockwerk mit Luxuswohnungen", "Teljes emelet luxuslakásokkal"), d: L4("Un étage complet d'un immeuble, à rénover en appartements haut de gamme.", "A full floor of a building, to be renovated into high-end apartments.", "Ein komplettes Stockwerk eines Gebäudes, das zu hochwertigen Wohnungen renoviert wird.", "Egy épület teljes emelete, amelyet exkluzív lakásokká újítanánk fel.") },
+    { t: L4("Étage entier d'appartements pour étudiants", "Whole floor of student apartments", "Ganzes Stockwerk mit Studentenwohnungen", "Teljes emelet diáklakásokkal"), d: L4("Un étage complet d'un immeuble, à aménager en appartements pour étudiants.", "A full floor of a building, to be fitted out as student apartments.", "Ein komplettes Stockwerk eines Gebäudes, das zu Studentenwohnungen ausgebaut wird.", "Egy épület teljes emelete, amelyet diáklakásokká alakítanánk ki.") },
+  ],
+  seekNote: L4("Types de projets recherchés : il ne s'agit ni de biens à vendre ni d'une offre.", "Types of projects we are looking for: these are neither properties for sale nor an offer.", "Gesuchte Projekttypen: Es handelt sich weder um Objekte zum Verkauf noch um ein Angebot.", "Keresett projekttípusok: ezek nem eladó ingatlanok és nem ajánlat."),
   refsT: L4("Nos réalisations", "Our completed work", "Unsere realisierten Projekte", "Elkészült munkáink"),
   refsAll: L4("Toutes nos références", "All our references", "Alle Referenzen", "Összes referenciánk"),
   teamT: L4("L'équipe derrière les projets", "The team behind the projects", "Das Team hinter den Projekten", "A projektek mögötti csapat"),
@@ -767,6 +775,14 @@ function investPage(l) {
 <section class="sec wrap">
   <h2>${I.prjT[l]}</h2>
   <div class="grid3 prj">${I.prj.map((x) => `<a class="dref" href="${R(x.href)}">${img1(l, route, x.img, `${x.name}, Budapest`)}<span class="dref-t"><span><strong>${esc(x.name)}</strong> · ${x.dist[l]} · ${x.st[l]}</span><span class="muted small">${x.f.map((y) => y[l]).join(" · ")}</span>${x.study ? `<span class="btn dref-cta">${blog.caseStudy[l]} →</span>` : ""}</span></a>`).join("")}</div>
+</section>
+<section class="sec wrap">
+  <h2>${I.seekT[l]}</h2>
+  <p class="muted">${I.seekI[l]}</p>
+  <div class="svc al">
+    ${I.seek.map((s, i) => `<div><p class="num">0${i + 1}</p><h3>${s.t[l]}</h3><p class="muted">${s.d[l]}</p></div>`).join("")}
+  </div>
+  <p class="small muted" style="margin-top:20px;font-style:italic">${I.seekNote[l]}</p>
 </section>
 <section class="sec wrap team">
   <h2>${I.teamT[l]}</h2>
