@@ -3,7 +3,7 @@
 // 2. Contact form from src/assets/site.js: {type:"contact", name, email, phone, property, message, page, lang, ms}
 //    -> tab "Contacts" + one email to contact@estatelys.com (reply-to = the visitor). Answers "ok" when done.
 // Deploy: Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy (keeps the same /exec URL).
-const EVENTS = ["brochure", "contact", "visit", "email", "facebook", "rental"];
+const EVENTS = ["brochure", "contact", "visit", "email", "facebook", "rental", "partner"];
 const TO = "contact@estatelys.com";
 
 function doPost(e) {

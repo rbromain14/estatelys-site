@@ -1,7 +1,7 @@
 /* Estatelys click events (same principle as dueo.eu track.js). No cookie, no identifier:
    sends {event, page, lang, label} to SITE.eventsEndpoint, which adds one row to the "Events" sheet.
    Events: brochure (PDF download), contact (contact page / button), visit (viewing request),
-   email (mailto link), facebook, rental (rental page viewing request). */
+   email (mailto link), facebook, rental (rental page viewing request), partner (partner logo / link). */
 (function () {
   var url = document.documentElement.getAttribute("data-ev-url");
   if (!url) return;
