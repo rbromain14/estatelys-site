@@ -4,6 +4,40 @@
   function onScroll() { if (hdr) hdr.classList.toggle("solid", window.scrollY > 40); }
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
+
+  // header: slightly smaller once scrolled (all pages)
+  (function () {
+    if (!hdr) return;
+    function sh() { hdr.classList.toggle("shrunk", window.scrollY > 120); }
+    window.addEventListener("scroll", sh, { passive: true }); sh();
+  })();
+
+  // back-to-top button (appears after 900 px)
+  (function () {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "totop"; b.hidden = true;
+    var l = (document.documentElement.lang || "en").slice(0, 2);
+    b.setAttribute("aria-label", { fr: "Retour en haut", de: "Nach oben", hu: "Vissza a lap tetejére" }[l] || "Back to top");
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+    b.addEventListener("click", function () { window.scrollTo({ top: 0 }); });
+    document.body.appendChild(b);
+    function t() { b.hidden = window.scrollY < 900; }
+    window.addEventListener("scroll", t, { passive: true }); t();
+  })();
+
+  // scroll reveal: only blocks below the fold are hidden, and only if JS and IntersectionObserver work
+  (function () {
+    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var els = [].slice.call(document.querySelectorAll(".sec-h, .card, .inv-card, .gal-i")).filter(function (e) {
+      return e.getBoundingClientRect().top > window.innerHeight;
+    });
+    var io = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("rv-in"); io.unobserve(x.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    els.forEach(function (e) { e.classList.add("rv"); io.observe(e); });
+    setTimeout(function () { document.querySelectorAll(".rv:not(.rv-in)").forEach(function (e) { if (e.getBoundingClientRect().top < window.innerHeight) e.classList.add("rv-in"); }); }, 2500);
+  })();
+
   // mobile menu
   var burger = document.querySelector(".burger"), mnav = document.getElementById("mnav");
   if (burger && mnav) {

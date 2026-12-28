@@ -322,3 +322,13 @@ picture{display:contents}
 .terms.tc .eyebrow{justify-content:center}
 .terms.tc .terms-n{margin-left:auto;margin-right:auto}
 @media (max-width:560px){.hero.hc h1{font-size:clamp(1.8rem,8.4vw,2.3rem);-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}}
+
+/* scroll effects (SI-20261228-1) */
+.hdr-in{transition:height .25s}
+.hdr.shrunk .hdr-in{height:62px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.rv-in{opacity:1;transform:none}
+.totop{position:fixed;right:18px;bottom:18px;z-index:45;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(18,17,15,.92);color:var(--gold,#c8a96a);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.totop[hidden]{display:none}
+body:has(.inv-sticky) .totop{bottom:84px}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}
