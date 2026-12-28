@@ -735,8 +735,8 @@ function investPage(l) {
     <h1>${I.title[l]}</h1>
     <p class="lead">${I.lead[l]}</p>
     <div class="row">
-      <a class="btn" href="#contact">${I.cta1[l]}</a>
-      <a class="btn btn-o" href="#contact">${I.cta2[l]}</a>
+      <a class="btn" href="#contact" data-ev="contact">${I.cta1[l]}</a>
+      <a class="btn btn-o" href="#contact" data-ev="contact">${I.cta2[l]}</a>
     </div>
   </div>
 </section>
