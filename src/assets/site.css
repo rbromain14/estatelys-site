@@ -332,3 +332,4 @@ picture{display:contents}
 .totop[hidden]{display:none}
 body:has(.inv-sticky) .totop{bottom:84px}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}
+.inv-faq .rfaq details:first-child{border-top:0}
