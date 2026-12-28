@@ -694,7 +694,7 @@ const INVEST = {
   bios: {
     projects: L4("...25 ans d'expérience dans le management de projet et la gestion d'équipe pluridisciplinaire", "...25 years of experience in project management and multidisciplinary team management", "...25 Jahre Erfahrung in Projektmanagement und in der Führung interdisziplinärer Teams", "...25 év tapasztalat projektmenedzsmentben és multidiszciplináris csapatok vezetésében"),
   },
-  photos: { projects: "team-romain" },
+  photos: {}, // no personal photos on the site (Romain, 28 Dec 2026): initials are shown instead
   stepsT: L4("Comment ça marche", "How it works", "So funktioniert es", "Hogyan működik"),
   steps: [
     { t: L4("Vous nous écrivez", "You write to us", "Sie schreiben uns", "Ön ír nekünk"), d: L4("Le formulaire ci-dessous ou un e-mail : nom, e-mail, pays.", "The form below or an email: name, email, country.", "Das Formular unten oder eine E-Mail: Name, E-Mail, Land.", "Az alábbi űrlap vagy egy e-mail: név, e-mail, ország.") },
