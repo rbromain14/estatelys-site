@@ -1196,6 +1196,13 @@ ${items}
 `);
 }
 write(join(OUT, "404.html"), notFound());
+// Redirect stubs (GitHub Pages cannot send 301): old URLs that Google still has (Search Console 404 alert, 27 Dec 2026).
+// Paulay Ede 18 rental page was removed on 26 Nov 2026 when the flat was sold; its sale page is the successor.
+const REDIRECTS = [["rentals/paulay-ede-18/", "projects/paulay-ede-18/"]];
+for (const [from, to] of REDIRECTS) for (const l of LANGS) {
+  const target = abs(l, to);
+  write(join(OUT, ...(l === "fr" ? [] : [l]), from, "index.html"), `<!doctype html><html lang="${l}"><head><meta charset="utf-8"><title>${esc(SITE.name)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0;url=${target}"></head><body><a href="${target}">${target}</a></body></html>\n`);
+}
 writeFileSync(join(OUT, "CNAME"), SITE.domain + "\n");
 writeFileSync(join(OUT, ".nojekyll"), "");
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: https://${SITE.domain}/sitemap.xml\n`);
