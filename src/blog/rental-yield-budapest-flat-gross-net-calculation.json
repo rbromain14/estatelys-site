@@ -1,0 +1,132 @@
+{
+  "slug": "rental-yield-budapest-flat-gross-net-calculation",
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "cover": "rakoczi-03",
+  "coverAlt": {
+    "fr": "Photo du Rákóczi út 40, Budapest VII",
+    "en": "Photo of Rákóczi út 40, Budapest VII",
+    "de": "Foto der Rákóczi út 40, Budapest VII",
+    "hu": "Fotó a Rákóczi út 40-ről, Budapest VII."
+  },
+  "title": {
+    "fr": "Rendement locatif d'un appartement à Budapest : calculer le brut et le net",
+    "en": "Rental yield of a Budapest flat: how to calculate gross and net",
+    "de": "Mietrendite einer Wohnung in Budapest: Brutto und Netto richtig berechnen",
+    "hu": "Egy budapesti lakás bérleti hozama: bruttó és nettó számítása"
+  },
+  "seoTitle": {
+    "fr": "Rendement locatif Budapest : brut et net | Estatelys",
+    "en": "Rental yield Budapest: gross and net | Estatelys",
+    "de": "Mietrendite Budapest: brutto und netto | Estatelys",
+    "hu": "Bérleti hozam Budapest: bruttó és nettó | Estatelys"
+  },
+  "summary": {
+    "fr": "Formule du rendement brut, coûts qui le réduisent, impôt de 15 % et exemple chiffré : comment passer du rendement annoncé au rendement réel d'un appartement à Budapest.",
+    "en": "The gross yield formula, the costs that reduce it, the 15% tax and a worked example: how to get from the advertised yield to the real yield of a Budapest flat.",
+    "de": "Formel der Bruttorendite, Kosten, die sie mindern, 15 % Steuer und ein Rechenbeispiel: von der beworbenen zur tatsächlichen Rendite einer Wohnung in Budapest.",
+    "hu": "A bruttó hozam képlete, a hozamot csökkentő költségek, a 15%-os adó és egy számpélda: a hirdetett hozamtól a budapesti lakás valódi hozamáig."
+  },
+  "sections": [
+    {
+      "h": {
+        "fr": "L'essentiel",
+        "en": "The short version",
+        "de": "Das Wichtigste auf einen Blick",
+        "hu": "Röviden"
+      },
+      "body": {
+        "fr": "- **Le rendement brut = loyer annuel ÷ prix d'achat × 100.** Il ignore impôts, travaux, vacance et frais d'agence [1].\n- **Le rendement net est plus bas** : Global Property Guide l'estime « généralement 1,5 à 2 points » sous le brut [1] ; un conseiller en investissement cité plus bas avance 1 à 1,5 point pour Budapest [2]. Aucune des deux sources n'est une mesure officielle : calculez avec vos propres chiffres.\n- **L'impôt sur le loyer est de 15 %**, avec forfait de 10 % ou frais réels [3].\n- **Pour comparer deux biens, utilisez le même mode de calcul** pour les deux, avec les frais d'acquisition dans le prix.",
+        "en": "- **Gross yield = annual rent ÷ purchase price × 100.** It ignores taxes, repairs, vacancy and agent fees [1].\n- **Net yield is lower**: Global Property Guide says it is \"typically around 1.5% to 2% lower\" than gross [1]; an investment adviser quoted below gives 1 to 1.5 points for Budapest [2]. Neither is an official measure: run the numbers with your own figures.\n- **Tax on rent is 15%**, with a 10% flat deduction or actual costs [3].\n- **To compare two flats, use the same method for both**, with purchase costs included in the price.",
+        "de": "- **Bruttorendite = Jahresmiete ÷ Kaufpreis × 100.** Sie ignoriert Steuern, Reparaturen, Leerstand und Maklerkosten [1].\n- **Die Nettorendite ist niedriger**: Global Property Guide nennt sie „typically around 1.5% to 2% lower“ als brutto [1]; ein unten zitierter Anlageberater nennt für Budapest 1 bis 1,5 Punkte [2]. Beides sind keine amtlichen Messwerte: Rechnen Sie mit Ihren eigenen Zahlen.\n- **Die Steuer auf Mieteinnahmen beträgt 15 %**, mit 10 % Pauschale oder tatsächlichen Kosten [3].\n- **Zum Vergleich zweier Wohnungen** dieselbe Methode für beide verwenden, mit den Kaufnebenkosten im Preis.",
+        "hu": "- **Bruttó hozam = éves bérleti díj ÷ vételár × 100.** Nem számol adóval, javítással, kihasználatlansággal és ügynöki díjjal [1].\n- **A nettó hozam alacsonyabb**: a Global Property Guide szerint „általában 1,5–2 százalékponttal” a bruttó alatt van [1]; az alább idézett befektetési tanácsadó Budapestre 1–1,5 pontot ír [2]. Egyik sem hivatalos mérés: számoljon a saját adataival.\n- **A bérleti díj adója 15%**, 10%-os költséghányaddal vagy tényleges költségekkel [3].\n- **Két lakás összehasonlításához** mindkettőre ugyanazt a módszert használja, a vásárlási költségeket az árba számítva."
+      }
+    },
+    {
+      "h": {
+        "fr": "La formule du rendement brut",
+        "en": "The gross yield formula",
+        "de": "Die Formel der Bruttorendite",
+        "hu": "A bruttó hozam képlete"
+      },
+      "body": {
+        "fr": "Global Property Guide donne la formule : (loyer mensuel médian × 12) ÷ prix d'achat médian × 100, et précise que tous ses rendements sont bruts, « avant impôts, frais de réparation, ground rents, frais d'agence et tous autres coûts » [1]. C'est le chiffre que montrent la plupart des annonces et des classements : il sert à repérer, pas à décider.\n\nPour un bien précis, utilisez le loyer réellement obtenu ou, à défaut, des annonces comparables dans la même rue, et le prix d'achat augmenté des frais d'acquisition (voir notre guide sur les coûts d'achat).",
+        "en": "Global Property Guide gives the formula: (median monthly rent × 12) ÷ median purchase price × 100, and states that all its yields are gross, \"before taxes, repair costs, ground rents, estate agents' fees, and any other costs\" [1]. This is the figure most listings and rankings show: it helps you spot candidates, not decide.\n\nFor a specific flat, use the rent actually obtained or, failing that, comparable listings on the same street, and the purchase price plus acquisition costs (see our guide on the costs of buying).",
+        "de": "Global Property Guide nennt die Formel: (Median-Monatsmiete × 12) ÷ Median-Kaufpreis × 100, und stellt klar, dass alle Renditen brutto sind, „before taxes, repair costs, ground rents, estate agents' fees, and any other costs“ [1]. Diese Zahl zeigen die meisten Inserate und Ranglisten: Sie hilft beim Auswählen, nicht beim Entscheiden.\n\nFür eine konkrete Wohnung nehmen Sie die tatsächlich erzielte Miete oder, ersatzweise, vergleichbare Inserate in derselben Straße, und den Kaufpreis plus Erwerbskosten (siehe unseren Leitfaden zu den Kaufkosten).",
+        "hu": "A Global Property Guide képlete: (medián havi bérleti díj × 12) ÷ medián vételár × 100, és kimondja, hogy minden hozama bruttó, azaz „adók, javítási költségek, földbérlet, ingatlanközvetítői díjak és minden egyéb költség előtt” [1]. Ezt a számot mutatja a legtöbb hirdetés és rangsor: kiválasztásra jó, döntésre nem.\n\nEgy konkrét lakásnál a ténylegesen elért bérleti díjat használja, ennek hiányában ugyanazon utca hasonló hirdetéseit, a vételárat pedig a szerzési költségekkel növelve (lásd a vásárlási költségekről szóló útmutatónkat)."
+      }
+    },
+    {
+      "h": {
+        "fr": "Les coûts qui séparent le brut du net",
+        "en": "Costs between gross and net",
+        "de": "Kosten zwischen brutto und netto",
+        "hu": "A bruttó és a nettó közötti költségek"
+      },
+      "body": {
+        "fr": "Un conseiller en investissement (article du 6 juil. 2026) donne des ordres de grandeur pour Budapest [2] :\n- **entretien et assurance** : 5 000 à 6 000 Ft/m² par an ;\n- **vacance** : il retient 10 % dans son exemple ;\n- **gestion déléguée** : 8 % des loyers + TVA, plus un mois de loyer au placement ;\n- **impôt** : 15 % du revenu net, ou forfait de 10 %.\nCe sont les estimations d'un conseiller commercial, pas des chiffres officiels : votre bien peut être très différent. Prévoyez aussi les charges de copropriété non refacturées et les taxes locales (renseignez-vous auprès de la mairie d'arrondissement, les règles varient).\n\nÉcart brut-net cité : 1 à 1,5 point [2] contre 1,5 à 2 points [1]. Retenez surtout qu'il faut le calculer bien par bien.",
+        "en": "An investment adviser (article of 6 Jul 2026) gives orders of magnitude for Budapest [2]:\n- **maintenance and insurance**: HUF 5,000 to 6,000 per m² per year;\n- **vacancy**: 10% in his example;\n- **outsourced management**: 8% of rent + VAT, plus one month's rent for placing a tenant;\n- **tax**: 15% of net income, or the 10% flat deduction.\nThese are a commercial adviser's estimates, not official figures: your flat can be very different. Also allow for condominium charges you do not pass on and local taxes (ask the district office, rules vary).\n\nThe quoted gross-to-net gap is 1 to 1.5 points [2] against 1.5 to 2 points [1]. The lesson: compute it flat by flat.",
+        "de": "Ein Anlageberater (Artikel vom 6.7.2026) nennt Größenordnungen für Budapest [2]:\n- **Instandhaltung und Versicherung**: 5.000 bis 6.000 Ft pro m² und Jahr;\n- **Leerstand**: in seinem Beispiel 10 %;\n- **ausgelagerte Verwaltung**: 8 % der Mieten + MwSt, plus eine Monatsmiete für die Vermittlung;\n- **Steuer**: 15 % des Nettoeinkommens oder 10 % Pauschale.\nDas sind Schätzungen eines kommerziellen Beraters, keine amtlichen Zahlen: Ihre Wohnung kann ganz anders liegen. Rechnen Sie auch nicht weitergegebene Gemeinschaftskosten und lokale Steuern ein (beim Bezirksamt nachfragen, die Regeln variieren).\n\nDie genannte Differenz brutto–netto liegt bei 1 bis 1,5 Punkten [2] bzw. 1,5 bis 2 Punkten [1]. Fazit: Wohnung für Wohnung nachrechnen.",
+        "hu": "Egy befektetési tanácsadó (2026. júl. 6-i cikk) nagyságrendeket ad Budapestre [2]:\n- **karbantartás és biztosítás**: évi 5000–6000 Ft/m²;\n- **kihasználatlanság**: példájában 10%;\n- **kiszervezett kezelés**: a bérleti díj 8%-a + áfa, plusz egy havi bérleti díj a bérlő megtalálásáért;\n- **adó**: a nettó jövedelem 15%-a, vagy a 10%-os költséghányad.\nEzek egy kereskedelmi tanácsadó becslései, nem hivatalos adatok: az Ön lakása nagyon más lehet. Számoljon a bérlőre nem hárított közös költséggel és a helyi adókkal is (kérdezze a kerületi önkormányzatot, a szabályok eltérnek).\n\nAz idézett bruttó–nettó különbség 1–1,5 pont [2], illetve 1,5–2 pont [1]. A tanulság: lakásonként számolja ki."
+      }
+    },
+    {
+      "h": {
+        "fr": "Exemple chiffré (montants fictifs)",
+        "en": "Worked example (fictional amounts)",
+        "de": "Rechenbeispiel (fiktive Beträge)",
+        "hu": "Számpélda (kitalált összegek)"
+      },
+      "body": {
+        "fr": "Un appartement fictif acheté 150 000 € tout compris, loué 800 € par mois :\n1. Loyer annuel : 9 600 € → **rendement brut 6,4 %**.\n2. Un mois de vacance : loyers encaissés 8 800 €.\n3. Entretien, assurance et charges non refacturées : 900 € → revenu avant impôt 7 900 € → **5,3 %**.\n4. Impôt au forfait de 10 % : 15 % × (90 % × 8 800 €) = 1 188 €.\n5. Revenu après impôt : 8 800 − 900 − 1 188 = 6 712 € → **rendement net après impôt 4,5 %**.\nIci l'écart entre brut et net est de 1,9 point. Ces chiffres sont inventés pour montrer la méthode : ce ne sont ni un loyer ni un prix d'un bien Estatelys. Au forfait, les 900 € de frais ne se déduisent pas de la base fiscale [3].",
+        "en": "A fictional flat bought for €150,000 all-in, let at €800 a month:\n1. Annual rent: €9,600 → **gross yield 6.4%**.\n2. One month of vacancy: rent collected €8,800.\n3. Maintenance, insurance and non-recharged charges: €900 → income before tax €7,900 → **5.3%**.\n4. Tax under the 10% flat deduction: 15% × (90% × €8,800) = €1,188.\n5. Income after tax: 8,800 − 900 − 1,188 = €6,712 → **net yield after tax 4.5%**.\nHere the gap between gross and net is 1.9 points. These figures are invented to show the method: they are neither a rent nor a price of any Estatelys property. Under the flat deduction, the €900 of costs cannot also be deducted from the tax base [3].",
+        "de": "Eine fiktive Wohnung, für 150.000 € inklusive aller Kosten gekauft und für 800 € im Monat vermietet:\n1. Jahresmiete: 9.600 € → **Bruttorendite 6,4 %**.\n2. Ein Monat Leerstand: vereinnahmte Miete 8.800 €.\n3. Instandhaltung, Versicherung und nicht weitergegebene Kosten: 900 € → Einkommen vor Steuern 7.900 € → **5,3 %**.\n4. Steuer mit 10 % Pauschale: 15 % × (90 % × 8.800 €) = 1.188 €.\n5. Einkommen nach Steuern: 8.800 − 900 − 1.188 = 6.712 € → **Nettorendite nach Steuern 4,5 %**.\nHier beträgt der Abstand zwischen brutto und netto 1,9 Punkte. Die Zahlen sind erfunden, um die Methode zu zeigen: Es sind weder Miete noch Preis einer Estatelys-Immobilie. Bei der Pauschale lassen sich die 900 € Kosten nicht zusätzlich von der Steuerbasis abziehen [3].",
+        "hu": "Egy kitalált lakás, 150 000 € teljes költséggel megvéve, havi 800 €-ért kiadva:\n1. Éves bérleti díj: 9600 € → **bruttó hozam 6,4%**.\n2. Egy hónap kihasználatlanság: befolyt bérleti díj 8800 €.\n3. Karbantartás, biztosítás és tovább nem hárított költségek: 900 € → adózás előtti jövedelem 7900 € → **5,3%**.\n4. Adó 10%-os költséghányaddal: 15% × (90% × 8800 €) = 1188 €.\n5. Adózás utáni jövedelem: 8800 − 900 − 1188 = 6712 € → **adózás utáni nettó hozam 4,5%**.\nItt a bruttó és a nettó különbsége 1,9 pont. Ezek a számok a módszer bemutatására kitaláltak: nem egy Estatelys-ingatlan bérleti díja vagy ára. A költséghányad mellett a 900 € költség nem vonható le külön az adóalapból [3]."
+      }
+    },
+    {
+      "h": {
+        "fr": "Les loyers bougent : vérifier avant d'acheter",
+        "en": "Rents move: check before you buy",
+        "de": "Mieten ändern sich: vor dem Kauf prüfen",
+        "hu": "A bérleti díjak változnak: vásárlás előtt ellenőrizze"
+      },
+      "body": {
+        "fr": "Selon l'indice de loyers KSH–ingatlan.com de juin 2026, les loyers affichés à Budapest étaient 4,7 % plus élevés qu'un an plus tôt [4]. Cet indice suit les annonces, pas les baux signés, et ne dit pas ce que rapportera un bien précis.\n\nAvant d'acheter : demandez le bail et les loyers réellement encaissés, comparez avec des annonces actuelles de la même rue, vérifiez les règles de location de l'arrondissement et faites valider la fiscalité par un comptable hongrois. Ce guide est une information générale, pas un conseil en investissement ni fiscal.",
+        "en": "According to the KSH–ingatlan.com rent index for June 2026, advertised rents in Budapest were 4.7% higher than a year earlier [4]. The index tracks listings, not signed leases, and does not tell you what a given flat will earn.\n\nBefore buying: ask for the lease and the rents actually received, compare with current listings on the same street, check the district's rental rules, and have a Hungarian accountant confirm the tax treatment. This guide is general information, not investment or tax advice.",
+        "de": "Laut dem KSH–ingatlan.com-Mietindex für Juni 2026 lagen die inserierten Mieten in Budapest 4,7 % über dem Vorjahr [4]. Der Index erfasst Inserate, nicht abgeschlossene Mietverträge, und sagt nichts darüber, was eine bestimmte Wohnung einbringt.\n\nVor dem Kauf: Mietvertrag und tatsächlich erhaltene Mieten verlangen, mit aktuellen Inseraten derselben Straße vergleichen, die Vermietungsregeln des Bezirks prüfen und die Besteuerung von einem ungarischen Steuerberater bestätigen lassen. Dieser Leitfaden ist allgemeine Information, keine Anlage- oder Steuerberatung.",
+        "hu": "A KSH–ingatlan.com bérleti díj index 2026. júniusi adata szerint a budapesti hirdetett bérleti díjak 4,7%-kal voltak magasabbak egy évvel korábbinál [4]. Az index a hirdetéseket követi, nem az aláírt szerződéseket, és nem mondja meg, mennyit hoz egy adott lakás.\n\nVásárlás előtt kérje el a bérleti szerződést és a ténylegesen befolyt díjakat, vesse össze ugyanazon utca aktuális hirdetéseivel, ellenőrizze a kerület bérbeadási szabályait, és az adózást erősíttesse meg magyar könyvelővel. Ez az útmutató általános tájékoztatás, nem befektetési vagy adótanács."
+      }
+    }
+  ],
+  "properties": [
+    "rakoczi-40"
+  ],
+  "resources": [
+    "costs",
+    "buy",
+    "check"
+  ],
+  "sources": [
+    {
+      "title": "Global Property Guide: Gross rental yields in Hungary (last update Aug 2026)",
+      "url": "https://www.globalpropertyguide.com/europe/hungary/rental-yields",
+      "seen": "2026-12-29"
+    },
+    {
+      "title": "Cyril Jarnias: Rental Yield in Hungary, how much can a Budapest apartment really earn? (6 Jul 2026)",
+      "url": "https://www.jarniascyril.com/international-real-estate/invest-in-hungarian-real-estate/rental-yield-hungary-2026-apartment-budapest/",
+      "seen": "2026-12-29"
+    },
+    {
+      "title": "NAV: Lakáskiadás (page dated 14 Oct 2026)",
+      "url": "https://nav.gov.hu/Elethelyzetek-adozasa/vagyonugyek/Lakaskiadas",
+      "seen": "2026-12-29"
+    },
+    {
+      "title": "KSH: HCSO–ingatlan.com rent index, June 2026",
+      "url": "https://www.ksh.hu/s/en/experimental-statistics/publications/hcsoingatlancom-rent-index-june-2026/",
+      "seen": "2026-12-29"
+    }
+  ]
+}
